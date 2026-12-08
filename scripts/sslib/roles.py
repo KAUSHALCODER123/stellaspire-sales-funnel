@@ -112,12 +112,17 @@ def _words(text: str) -> str:
     return f" {re.sub(r'[^a-z0-9&]+', ' ', text.lower()).strip()} "
 
 
+def _norm_title(text: str) -> str:
+    """Word-level form of a title; "VP of Engineering" = "VP Engineering", "Chief Technology Officer" = "CTO"."""
+    return _words(text).replace(" of ", " ").replace(" chief technology officer ", " cto ")
+
+
 def buyer_rank(title: str | None, family: str) -> int | None:
     """Index of the first buyer title (priority order) the person's title contains, word-level; None if none."""
     if not title or family not in FAMILIES:
         return None
-    t = _words(title).replace(" of ", " ")  # "VP of Engineering" counts as "VP Engineering"
-    return next((i for i, b in enumerate(FAMILIES[family].buyer_titles) if _words(b).replace(" of ", " ") in t), None)
+    t = _norm_title(title)
+    return next((i for i, b in enumerate(FAMILIES[family].buyer_titles) if _norm_title(b) in t), None)
 
 
 def title_matches_buyer(title: str | None, family: str) -> bool:
