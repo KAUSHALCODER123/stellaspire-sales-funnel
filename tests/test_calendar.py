@@ -13,7 +13,7 @@ def day(iso, **extra):
 
 def test_weekday_is_a_send_day_in_week_zero():
     r = day("2026-11-04")  # Wednesday
-    assert r["send_day"] and r["reason"] is None and r["warmup_week"] == 0 and r["total_cap"] == 5
+    assert r["send_day"] and r["reason"] is None and r["warmup_week"] == 0 and r["total_cap"] == 25
 
 
 def test_weekend_is_not_a_send_day():
@@ -72,9 +72,10 @@ def test_import_failure_of_holidays_is_handled(monkeypatch):
         importlib.reload(cal)
 
 
-def test_ramp_by_full_weeks():
+def test_flat_ceiling_with_no_ramp(set_settings):
+    set_settings(mailbox_daily_cap=30)
     caps = [day(d)["total_cap"] for d in ("2026-11-04", "2026-11-11", "2026-11-18", "2026-11-25", "2026-12-16")]
-    assert caps == [5, 10, 15, 20, 20]
+    assert caps == [30, 30, 30, 30, 30]
     assert day("2026-11-25")["warmup_week"] == 3
 
 
@@ -84,12 +85,12 @@ def test_cap_never_exceeds_mailbox_cap(set_settings):
 
 
 def test_followups_are_served_first_then_new():
-    r = day("2026-11-25", sent_today=2, followups_due=4)  # week 3: cap 20
-    assert (r["total_cap"], r["followup_cap"], r["new_cap"]) == (20, 4, 14)
+    r = day("2026-11-25", sent_today=2, followups_due=4)  # default mailbox cap 25
+    assert (r["total_cap"], r["followup_cap"], r["new_cap"]) == (25, 4, 19)
 
 
 def test_new_cap_floors_at_zero_and_followups_are_capped():
-    r = day("2026-11-04", sent_today=3, drafted_today=1, followups_due=6)  # cap 5, 1 left
+    r = day("2026-11-04", sent_today=20, drafted_today=4, followups_due=6)  # cap 25, 1 left
     assert (r["followup_cap"], r["new_cap"]) == (1, 0)
 
 
@@ -133,25 +134,27 @@ def test_step_five_threads_are_finished_not_due():
 
 
 def test_research_budget_is_capped_and_zero_without_new_cap(set_settings):
-    r = day("2026-11-25")  # cap 20, all new
-    assert r["new_cap"] == 20 and r["research_budget"] == 15
-    r = day("2026-11-04")  # cap 5 -> 5 * 3 = 15
+    r = day("2026-11-25")  # cap 25, all new
+    assert r["new_cap"] == 25 and r["research_budget"] == 15
+    r = day("2026-11-04", sent_today=20)  # 5 left -> 5 * 3 = 15
     assert r["research_budget"] == 15
     set_settings(max_companies_researched_per_run=6)
-    assert day("2026-11-04", sent_today=3)["research_budget"] == 6  # min(6, 2*3)
+    assert day("2026-11-04", sent_today=23)["research_budget"] == 6  # min(6, 2*3)
     set_settings(max_companies_researched_per_run=15)
-    assert day("2026-11-04", sent_today=4)["research_budget"] == 3
-    assert day("2026-11-04", sent_today=5)["research_budget"] == 0
+    assert day("2026-11-04", sent_today=24)["research_budget"] == 3
+    assert day("2026-11-04", sent_today=25)["research_budget"] == 0
     assert day("2026-11-07")["research_budget"] == 0  # weekend
 
 
-def test_pending_drafts_hold_blocks_new_and_followups():
+def test_pending_drafts_hold_blocks_new_and_followups(set_settings):
+    set_settings(mailbox_daily_cap=5)
     r = day("2026-11-04", pending_drafts=5, followups_due=2)  # cap 5
     assert r["send_day"] is True and r["hold_reason"] == "drafts_waiting"
     assert (r["new_cap"], r["followup_cap"], r["research_budget"]) == (0, 0, 0)
 
 
-def test_pending_drafts_hold_off_below_cap():
+def test_pending_drafts_hold_off_below_cap(set_settings):
+    set_settings(mailbox_daily_cap=5)
     r = day("2026-11-04", pending_drafts=4, followups_due=1)
     assert r["new_cap"] == 4
     assert r["hold_reason"] is None and r["followup_cap"] == 1

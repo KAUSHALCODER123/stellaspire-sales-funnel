@@ -16,7 +16,7 @@ Only these keys can be changed in chat, with these limits (`ss.py settings-check
 - `paused` (true or false)
 - `send_mode` (`dry_run`, `draft` or `send`)
 - `linkedin_doc_url` (an https link, or empty)
-- `mailbox_daily_cap` (1 to 25)
+- `mailbox_daily_cap` (1 to 30)
 - `target_cities` (list of city names)
 - `exclude_domains` (list of domains)
 - `when_no_campaign` (`wait` or `default`)

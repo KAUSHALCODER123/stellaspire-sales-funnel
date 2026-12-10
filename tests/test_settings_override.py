@@ -25,7 +25,7 @@ def test_disallowed_keys_rejected(key):
 
 @pytest.mark.parametrize("o", [
     {"paused": "yes"}, {"send_mode": "auto"}, {"linkedin_doc_url": "http://x.com/d"}, {"linkedin_doc_url": 5},
-    {"mailbox_daily_cap": 0}, {"mailbox_daily_cap": 26}, {"mailbox_daily_cap": True},
+    {"mailbox_daily_cap": 0}, {"mailbox_daily_cap": 31}, {"mailbox_daily_cap": True},
     {"target_cities": "Pune"}, {"target_cities": [1]}, {"exclude_domains": ["not a domain"]},
     {"when_no_campaign": "never"}, {"alert_email": "nope"}, {"alert_email": "a@b"},
     {"max_companies_researched_per_run": 0}, {"max_companies_researched_per_run": 41}, {"max_companies_researched_per_run": "5"}])
@@ -35,7 +35,7 @@ def test_bad_values_rejected(o):
 
 @pytest.mark.parametrize("o", [
     {"paused": False}, {"send_mode": "send"}, {"linkedin_doc_url": ""}, {"linkedin_doc_url": "https://docs.example.com/d/1"},
-    {"mailbox_daily_cap": 1}, {"mailbox_daily_cap": 25}, {"target_cities": ["Pune"]}, {"exclude_domains": ["example.com"]},
+    {"mailbox_daily_cap": 1}, {"mailbox_daily_cap": 30}, {"target_cities": ["Pune"]}, {"exclude_domains": ["example.com"]},
     {"when_no_campaign": "default"}, {"alert_email": "x@y.com"}, {"max_companies_researched_per_run": 40}, {}])
 def test_good_values_accepted(o):
     assert settings_check({"overrides": o})["ok"] is True
