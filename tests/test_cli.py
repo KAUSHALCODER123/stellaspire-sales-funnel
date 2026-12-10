@@ -21,7 +21,7 @@ def run(cmd, payload, raw=None):
 
 def test_round_trip_json():
     code, out = run("today", {"sent_today": 0, "drafted_today": 0, "followups_due": 0, "now": "2026-11-04T09:00:00+05:30"})
-    assert code == 0 and out["send_day"] is True and out["total_cap"] == 5
+    assert code == 0 and out["send_day"] is True and out["total_cap"] == 25
 
 
 def test_invalid_json_exits_2():

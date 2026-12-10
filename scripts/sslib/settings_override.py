@@ -28,7 +28,7 @@ RULES = {
     "send_mode": (lambda v: v in SEND_MODES and isinstance(v, str), f"send_mode must be one of {list(SEND_MODES)}"),
     "linkedin_doc_url": (lambda v: isinstance(v, str) and (v == "" or (v.startswith("https://") and " " not in v and len(v) > 8)),
                          "linkedin_doc_url must be an https URL or an empty string"),
-    "mailbox_daily_cap": (_bounded(1, 25), "mailbox_daily_cap must be a whole number from 1 to 25"),
+    "mailbox_daily_cap": (_bounded(1, 30), "mailbox_daily_cap must be a whole number from 1 to 30"),
     "target_cities": (_str_list, "target_cities must be a list of city names"),
     "exclude_domains": (lambda v: _str_list(v) and all(DOMAIN.match(x.strip().lower()) for x in v),
                         "exclude_domains must be a list of domains like example.com"),
