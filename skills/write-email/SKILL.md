@@ -38,13 +38,21 @@ python3 scripts/ss.py compose <<'JSON'
 JSON
 ```
 Compose inserts the proof sentence (step 1) and the opt-out line (above the sign-off), re-checks, and returns `body` (plain text), `body_html` (the same email as HTML) and `subject` (step 1). If it returns `error`, treat it like a failed check and count it as a try. Use its output text exactly; change nothing.
-6. Deliver, by the effective `send_mode` (`config/settings.json` plus this run's `load-settings` overrides):
+6. Final check, right before delivering (also in `draft` mode):
+```
+python3 scripts/ss.py gate <<'JSON'
+{"to": "asha.rao@acme.in", "step": 1, "subject": "<compose subject>", "body": "<compose body>", "email_status": "verified",
+ "company_domain": "acme.in", "thread_has_inbound": false, "do_not_contact": [], "emailed_today": []}
+JSON
+```
+`email_status` is the contact's `email-verify` status. `thread_has_inbound`: for steps 2 to 5, re-read the thread now; true if any message from them (not an auto-reply) is in it. `do_not_contact`: the run's current list (labels and `SS DNC` notes). `emailed_today`: every address emailed or drafted to so far today, by this run and by today's `SS Drafted` ledger notes. If `ok` is true, deliver. If `hold` is true (send mode only, outside 07:00 to 19:00 IST on a working day), deliver nothing now: list the email under "Held for the send window" with its `send_at`; the next daily run writes it again. Any `reasons`: deliver nothing, skip this contact for today and log "Skipped: final check, <reasons>". Never change the text or the inputs to get past it.
+7. Deliver, by the effective `send_mode` (`config/settings.json` plus this run's `load-settings` overrides):
    - `dry_run`: write nothing to Gmail. Put the final text in the report.
    - `draft`: `create_draft` with `body`, `htmlBody` set to `body_html`, and `includeSignature: true`. That makes Gmail append Nikita's own signature (logo, name, title, phone, links) after the text. Never create a draft without it.
    - `send`: send with the Gmail connector; if its send tool has an `includeSignature` option, set it true.
    Never type, add or edit signature text yourself: the text you send ends with the sign-off and Gmail adds the signature.
    Step 1 starts a new thread to the contact's verified address, using compose's subject. Steps 2 to 5 reply in the same thread (reply to the latest message, keep the thread, no new subject).
-7. Labels: Gmail refuses labels on drafts, so in `draft` mode do not label anything. The run records the draft in its ledger note and labels the thread after Nikita has sent it (see `commands/daily-run.md`). In `send` mode, label the sent thread `SS/Step-N` (N = this step) and its campaign label `SS/C-<slug>` right after sending (create a missing label first). In `dry_run` write and label nothing.
+8. Labels: Gmail refuses labels on drafts, so in `draft` mode do not label anything. The run records the draft in its ledger note and labels the thread after Nikita has sent it (see `commands/daily-run.md`). In `send` mode, label the sent thread `SS/Step-N` (N = this step) and its campaign label `SS/C-<slug>` right after sending (create a missing label first). In `dry_run` write and label nothing.
 
 Only ever write to the contact's verified address on the company domain. Never to the `.com` Stellaspire mailbox, never to a role mailbox.
 

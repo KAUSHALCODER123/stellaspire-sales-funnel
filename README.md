@@ -6,12 +6,14 @@ Everything it remembers is kept as labels in the sending mailbox. There is no da
 
 ## What it does each weekday
 1. Checks it is a working day (no weekends, no Indian public holidays) and that sending is not paused.
-2. Sorts new replies and stops follow-ups for anyone who answered.
+2. Sorts new replies and stops follow-ups for anyone who answered. Website form submissions (Webflow, Typeform, Google Forms and the like) are turned into leads and sent to you as an alert.
 3. Writes follow-ups that are due, only if the role is still open.
-4. Finds new companies hiring, researches them, picks a decision maker with a verified email.
-5. Writes the first email, within the day's limit.
+4. Finds new companies hiring (reading Greenhouse, Lever, Ashby and Workable job feeds directly when the company's own careers page links one), researches them, and picks a decision maker. Each address is graded verified, risky, guess or invalid against the company's own address pattern and mail server, and only verified ones are written to.
+5. Writes the first email, within the day's limit. A final check runs right before each draft or send (opt-outs, replies that came in, duplicates, leftover placeholders or links, and in send mode the 07:00 to 19:00 IST window on working days).
 6. Writes a LinkedIn connection note for each new contact with a LinkedIn profile (from Apollo, or found by the research agent). The notes go in one doc, newest day first, for you to send by hand. LinkedIn itself is never automated.
 7. Emails you a report. An interested reply gets its own alert email straight away.
+
+Suggested replies to objections follow `skills/handle-replies/objections.md`. The setup check also grades the sending domain's SPF, DKIM, DMARC, blocklists and age, and the weekly lessons come from real reply-rate numbers (`ss.py lessons`), not impressions. These parts are adapted from the open-source Sellbird project.
 
 Every hard rule (limits, who may be emailed, how old a role may be, what the email may say) is checked by a script, not by Claude's judgment. If a script says no, nothing is sent.
 
@@ -86,6 +88,7 @@ You change settings by chatting, not by editing files or asking for a new plugin
 - "Send alerts to name@example.com`
 - "Set the LinkedIn doc to <link>"
 - "Show my settings"
+- "Make the daily cap 50" (the cap is exactly the number you give; there is no ceiling, and naming a number is enough to save it)
 
 Claude shows the change before and after and saves only after your yes. Each change is a note to the mailbox itself (subject `SS Settings`, label `SS/Settings`; the newest note wins) holding only the values you changed. The warm-up start date, sending address, opt-out line and sender details are not changeable this way; they stay in the plugin file. `daily-run` and `reply-check` load the newest note first, only read it, and fall back to the plugin defaults (and tell you) if it is invalid.
 
@@ -93,7 +96,7 @@ Claude shows the change before and after and saves only after your yes. Each cha
 Open Claude and say "pause everything" (and `resume` to start again). The run will report that it is paused and write nothing. The plugin also pauses itself if the bounce rate goes above 3% (with at least 20 sends in 14 days) or anyone marks an email as spam. Fix the cause first, then un-pause.
 
 ## From draft to send mode
-Start in `draft` mode: the plugin creates Gmail drafts and you send them. When you have read a couple of weeks of drafts and are happy, and setup-check shows the test email sends without approval, say "switch to automatic sending". Claude warns that emails then go out without your review, and you must reply exactly "yes, send automatically". Daily limits still apply: 5 a day in the first week, then 10, 15, and 20 from week four, never above the mailbox cap. `dry_run` writes nothing to Gmail and only shows what it would do.
+Start in `draft` mode: the plugin creates Gmail drafts and you send them. When you have read a couple of weeks of drafts and are happy, and setup-check shows the test email sends without approval, say "switch to automatic sending". Claude warns that emails then go out without your review, and you must reply exactly "yes, send automatically". The daily limit still applies: exactly the `mailbox_daily_cap` you set, with no ramp and no ceiling in code. A high cap from a young domain raises bounce and spam risk; the plugin still pauses itself on a bounce rate above 3% or any spam complaint. `dry_run` writes nothing to Gmail and only shows what it would do.
 
 ## Improving it
 Every Monday the plugin reads the last 4 weeks of threads and writes up to 5 short lessons with their numbers (for example which subject style got more replies). Groups with fewer than 10 sends are marked "too early to tell". The lessons are saved as a note in the mailbox labelled `SS/Lessons`, and the next runs use the newest one to guide style and targeting. They can never override the limits, the email rules or the safety rules. The lessons and a "Suggested changes" list come in your Monday email.

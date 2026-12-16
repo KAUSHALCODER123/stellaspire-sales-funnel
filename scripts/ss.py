@@ -18,9 +18,12 @@ from sslib.deliverability import deliverability
 from sslib.email_check import check_email, check_linkedin
 from sslib.email_verify import email_verify
 from sslib.fit import fit
+from sslib.form_lead import form_lead
+from sslib.gate import gate
 from sslib.guard import check_contacts
 from sslib.health import health
 from sslib.imported import imported_leads
+from sslib.lessons import lessons
 from sslib.hiresome import HiresomeError, hiresome
 from sslib.proof import facts, proof
 from sslib.roles import role_check
@@ -31,7 +34,8 @@ COMMANDS = {"today": today, "role-check": role_check, "check-contacts": check_co
             "facts": facts, "check-email": check_email, "check-linkedin": check_linkedin, "compose": compose, "next-step": next_step,
             "health": health, "apollo": apollo, "hiresome": hiresome, "campaign": campaign, "imported-leads": imported_leads, "sync-plan": sync_plan,
             "campaign-check": campaign_check, "settings-check": settings_check, "load-settings": load_settings,
-            "email-verify": email_verify, "deliverability": deliverability, "ats": ats}
+            "email-verify": email_verify, "deliverability": deliverability, "ats": ats,
+            "gate": gate, "form-lead": form_lead, "lessons": lessons}
 
 
 def main(argv: list[str]) -> int:
