@@ -10,10 +10,13 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent / "vendor"))  # bundled holidays, dateutil, six: used only if not installed
 
 from sslib.apollo import ApolloError, apollo
+from sslib.ats import AtsError, ats
 from sslib.calendar_ist import next_step, today
 from sslib.campaigns import campaign, campaign_check
 from sslib.compose import compose
+from sslib.deliverability import deliverability
 from sslib.email_check import check_email, check_linkedin
+from sslib.email_verify import email_verify
 from sslib.fit import fit
 from sslib.guard import check_contacts
 from sslib.health import health
@@ -27,7 +30,8 @@ from sslib.settings_override import load_settings, settings_check
 COMMANDS = {"today": today, "role-check": role_check, "check-contacts": check_contacts, "fit": fit, "proof": proof,
             "facts": facts, "check-email": check_email, "check-linkedin": check_linkedin, "compose": compose, "next-step": next_step,
             "health": health, "apollo": apollo, "hiresome": hiresome, "campaign": campaign, "imported-leads": imported_leads, "sync-plan": sync_plan,
-            "campaign-check": campaign_check, "settings-check": settings_check, "load-settings": load_settings}
+            "campaign-check": campaign_check, "settings-check": settings_check, "load-settings": load_settings,
+            "email-verify": email_verify, "deliverability": deliverability, "ats": ats}
 
 
 def main(argv: list[str]) -> int:
@@ -39,7 +43,7 @@ def main(argv: list[str]) -> int:
         if not isinstance(inp, dict):
             raise ValueError("stdin must be one JSON object")
         out = COMMANDS[argv[1]](inp)
-    except (ApolloError, HiresomeError) as exc:
+    except (ApolloError, HiresomeError, AtsError) as exc:
         print(json.dumps({"error": str(exc)}))
         return 1
     except (ValueError, KeyError, TypeError) as exc:  # includes JSONDecodeError and missing keys
