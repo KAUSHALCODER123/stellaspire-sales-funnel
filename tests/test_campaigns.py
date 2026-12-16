@@ -216,3 +216,5 @@ def test_unknown_source_is_rejected_and_chat_cannot_create_imported_campaigns(se
         run()
     r = campaign_check({"campaign": camp("x", source="imported"), "existing_slugs": [], "now": NOW})
     assert not r["ok"] and any("imported campaigns come with the plugin file" in p for p in r["problems"])
+    ok = campaign_check({"campaign": camp("yc-x", source="yc"), "existing_slugs": [], "now": NOW})
+    assert not any("source must be" in p for p in ok["problems"])

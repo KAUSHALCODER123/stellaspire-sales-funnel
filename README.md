@@ -76,6 +76,8 @@ Targeting uses company and role traits only (role family, city, sector, company 
 ### The existing leads
 The plugin starts with the leads carried over from the old funnel: people with a verified email and a role posted in the last 30 days (14 days if only Apollo lists it). They sit in `config/imported-leads.json` and run as the campaign **existing-leads**, which ends when all of them are contacted or on 31 Dec. The runs email the freshest roles first, within the warm-up limit. Anyone the old funnel already emailed is on the blocklist (`config/already-contacted.csv`). To refresh both from the old database, run `python tools/export_leads.py` (it needs access to the old server).
 
+The **yc-india** campaign draws on `config/yc-companies.json`: YC companies with an India presence (41 hiring on YC, 89 not hiring on YC right now). The file names companies only. Each one still needs a fresh matching role and a verified buyer email before anything is sent. It starts as a draft: say "start the YC campaign" to turn it on. To refresh the list from the spreadsheet, run `python tools/import_yc.py <file.xlsx>` (needs openpyxl).
+
 ## Commands
 - "How is the funnel doing?": where things stand today.
 - "Never contact <email or domain> again".

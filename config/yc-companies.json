@@ -1,0 +1,3571 @@
+{
+ "imported_on": "2026-12-16",
+ "source": "YC directory, via the YC companies spreadsheet",
+ "companies": [
+  {
+   "name": "Razorpay",
+   "domain": "razorpay.com",
+   "website": "https://razorpay.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "India's only full-stack financial solutions company for businesses.",
+   "team_size": 2700,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2015",
+   "founders": [
+    {
+     "name": "Harshil Mathur",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/razorpay"
+  },
+  {
+   "name": "Groww",
+   "domain": "groww.in",
+   "website": "https://groww.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Asset Management",
+   "one_liner": "Making financial services simple, transparent and delightful. ",
+   "team_size": 1050,
+   "hiring_on_yc": true,
+   "yc_status": "Public",
+   "batch": "Winter 2018",
+   "founders": [
+    {
+     "name": "Lalit Keshre",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/groww"
+  },
+  {
+   "name": "Helloverify",
+   "domain": "helloverify.ae",
+   "website": "https://www.helloverify.ae",
+   "cities": [
+    "Noida"
+   ],
+   "locations": "Noida, UP, India",
+   "industry": "B2B -> Human Resources",
+   "one_liner": "Helloverify is a background screening platform (Checkr for India).  ",
+   "team_size": 600,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2018",
+   "founders": [
+    {
+     "name": "Varun Mirchandani",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Karan Mirchandani",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/helloverify"
+  },
+  {
+   "name": "Leena AI",
+   "domain": "leena.ai",
+   "website": "https://www.leena.ai",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New York City, NY, USA; New Delhi, DL, India",
+   "industry": "B2B",
+   "one_liner": "We at Leena AI build a virtual assistant that answers employee's…",
+   "team_size": 500,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2018",
+   "founders": [
+    {
+     "name": "Mayank Goyal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/leena-ai"
+  },
+  {
+   "name": "Drip Capital",
+   "domain": "dripcapital.com",
+   "website": "http://dripcapital.com",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Fintech",
+   "one_liner": "Digital trade finance and B2B commerce company",
+   "team_size": 280,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2015",
+   "founders": [
+    {
+     "name": "Pushkar Mukewar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/drip-capital"
+  },
+  {
+   "name": "Cashfree Payments",
+   "domain": "cashfree.com",
+   "website": "https://www.cashfree.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "Next-gen digital payments provider for India.",
+   "team_size": 200,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2017",
+   "founders": [
+    {
+     "name": "Reeju Datta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/cashfree-payments"
+  },
+  {
+   "name": "Clinikally",
+   "domain": "clinikally.com",
+   "website": "https://www.clinikally.com/",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "India's Telemedicine Platform & Online Pharmacy for Dermatology Care",
+   "team_size": 125,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Arjun Soin",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/clinikally"
+  },
+  {
+   "name": "Zuddl",
+   "domain": "zuddl.com",
+   "website": "http://www.zuddl.com",
+   "cities": [],
+   "locations": "San Francisco, CA, USA; TS, India; Remote",
+   "industry": "B2B",
+   "one_liner": "Zuddl is a modular platform for events and webinars that helps event…",
+   "team_size": 120,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Bharath Varma",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Vedha Sayyaparaju",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/zuddl"
+  },
+  {
+   "name": "Inito",
+   "domain": "inito.com",
+   "website": "https://www.inito.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Dubai, Dubai, United Arab Emirates; Bengaluru, KA, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "Enabling better self care with at-home hormone tracking.",
+   "team_size": 100,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Varun AV",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/inito"
+  },
+  {
+   "name": "Cityfurnish",
+   "domain": "cityfurnish.com",
+   "website": "https://cityfurnish.com/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New Delhi, DL, India",
+   "industry": "Consumer -> Home and Personal",
+   "one_liner": "Cityfurnish - Commitment-free furniture rentals for a better you!",
+   "team_size": 90,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Neerav Jain",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Saurabh Gupta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/cityfurnish"
+  },
+  {
+   "name": "Binks",
+   "domain": "getbinks.com",
+   "website": "https://getbinks.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Consumer -> Apparel and Cosmetics",
+   "one_liner": "A zero inventory, zero returns factory-to-consumer apparel company",
+   "team_size": 70,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2019",
+   "founders": [
+    {
+     "name": "Aamna Khan",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/binks"
+  },
+  {
+   "name": "Morphle Labs",
+   "domain": "morphlelabs.com",
+   "website": "https://morphlelabs.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Healthcare -> Medical Devices",
+   "one_liner": "Robotic Automation for cancer diagnostics - Robotic Microscopes &…",
+   "team_size": 65,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Rohit Hiwale",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/morphle-labs"
+  },
+  {
+   "name": "ZiffyHomes",
+   "domain": "ziffyhomes.com",
+   "website": "https://www.ziffyhomes.com/",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "Real Estate and Construction -> Housing and Real Estate",
+   "one_liner": "ZiffyHomes is managed corporate housing for white collar employees in…",
+   "team_size": 57,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2018",
+   "founders": [
+    {
+     "name": "Saurabh Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sanchal Ranjan",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/ziffyhomes"
+  },
+  {
+   "name": "Material Depot",
+   "domain": "materialdepot.com",
+   "website": "https://materialdepot.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Real Estate and Construction",
+   "one_liner": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
+   "team_size": 50,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Manish Reddy",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sarthak Agrawal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/material-depot"
+  },
+  {
+   "name": "OneFin",
+   "domain": "onefin.in",
+   "website": "https://www.onefin.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Credit and Lending",
+   "one_liner": "Shopify for Financial Services",
+   "team_size": 50,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2017",
+   "founders": [
+    {
+     "name": "Pratish Gandhi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/onefin"
+  },
+  {
+   "name": "Kodo",
+   "domain": "kodo.com",
+   "website": "https://www.kodo.com",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "Corporate card & spend management platform for Indian startups",
+   "team_size": 45,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Deepti Sanghi",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Gaurav Thapa",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/kodo"
+  },
+  {
+   "name": "SureBright",
+   "domain": "surebright.com",
+   "website": "https://surebright.com/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New Delhi, DL, India",
+   "industry": "B2B -> Retail",
+   "one_liner": "Apple Care-like warranty program for every retailer ",
+   "team_size": 35,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2024",
+   "founders": [
+    {
+     "name": "Manish Chauhan",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sanket Munjal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/surebright"
+  },
+  {
+   "name": "Landeed",
+   "domain": "landeed.com",
+   "website": "https://www.landeed.com/",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India",
+   "industry": "Fintech",
+   "one_liner": "Landeed is India’s digital infrastructure for property intelligence,…",
+   "team_size": 35,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Sanjay Mandava",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "ZJ Lin",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "J Richards",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/landeed"
+  },
+  {
+   "name": "RocketSDR",
+   "domain": "rocketsdr.ai",
+   "website": "https://rocketsdr.ai",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, India",
+   "industry": "Sales, AI",
+   "one_liner": "AI Native Sales Outreach Platform",
+   "team_size": 30,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Ayush Pateria",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Keshav chouksey",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/rocketsdr"
+  },
+  {
+   "name": "GoSats",
+   "domain": "gosats.io",
+   "website": "https://gosats.io",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech",
+   "one_liner": "GoSats helps you earn free bitcoin when you shop in India.",
+   "team_size": 26,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Mohammed Roshan",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/gosats"
+  },
+  {
+   "name": "Betterhalf",
+   "domain": "betterhalf.ai",
+   "website": "https://betterhalf.ai",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Consumer -> Social",
+   "one_liner": "India’s first and only marriage super app",
+   "team_size": 25,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Pawan Gupta",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Rahul Kumar Namdev",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/betterhalf"
+  },
+  {
+   "name": "Explorex",
+   "domain": "explorex.co",
+   "website": "https://explorex.co",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Consumer",
+   "one_liner": "Ecosystem Platform for Restaurants in India",
+   "team_size": 25,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Pritam Khan",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Mainak Sarkar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/explorex"
+  },
+  {
+   "name": "BusinessOnBot",
+   "domain": "businessonbot.com",
+   "website": "https://www.businessonbot.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Operations",
+   "one_liner": "Automated user acquisition & selling on WhatsApp for businesses",
+   "team_size": 25,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Kirushanth Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Mohit Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Aditya Chintapalli",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/businessonbot"
+  },
+  {
+   "name": "FamPay",
+   "domain": "fampay.in",
+   "website": "https://fampay.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "India’s first neobank for teenagers",
+   "team_size": 24,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2019",
+   "founders": [
+    {
+     "name": "Sambhav Jain",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Kush Taneja",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/fampay"
+  },
+  {
+   "name": "IMT Care",
+   "domain": "imt.care",
+   "website": "https://www.imt.care",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "Disrupting Indian Insurance space by empowering distrubutors",
+   "team_size": 23,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Rachit Puri",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Kunal Popat",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/imt-care"
+  },
+  {
+   "name": "Wifi Dabba, Inc.",
+   "domain": "dabba.com",
+   "website": "https://dabba.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Consumer",
+   "one_liner": "Decentralised broadband connectivity.",
+   "team_size": 21,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2017",
+   "founders": [
+    {
+     "name": "Shubhendu Sharma",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Karam Lakshman",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/wifi-dabba-inc"
+  },
+  {
+   "name": "Neodocs",
+   "domain": "neodocs.in",
+   "website": "https://www.neodocs.in",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Healthcare",
+   "one_liner": "Instant lab tests on your smartphone",
+   "team_size": 20,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Pratik Lodha",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Anurag Meena",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Nikunj Malpani",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/neodocs"
+  },
+  {
+   "name": "Infinity",
+   "domain": "infinityapp.in",
+   "website": "https://www.infinityapp.in/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "Business banking for cross-border SMBs & Startups",
+   "team_size": 15,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2024",
+   "founders": [
+    {
+     "name": "Sourav Choraria",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sidharth Choraria",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/infinity"
+  },
+  {
+   "name": "Optifye.ai",
+   "domain": "optifye.ai",
+   "website": "https://www.optifye.ai",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New Delhi, DL, India",
+   "industry": "B2B",
+   "one_liner": "AI cameras for workforce monitoring ",
+   "team_size": 12,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2025",
+   "founders": [
+    {
+     "name": "Kushal Mohta",
+     "title": "Founder",
+     "linkedin_url": "https://www.linkedin.com/in/kushal-mohta-6926931b4/"
+    },
+    {
+     "name": "Vivaan Baid",
+     "title": "Founder/CEO",
+     "linkedin_url": "https://www.linkedin.com/in/vivaan-baid-119415177/"
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/optifye-ai"
+  },
+  {
+   "name": "PrimeVault",
+   "domain": "primevault.com",
+   "website": "https://www.primevault.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "Fintech -> Asset Management",
+   "one_liner": "Infrastructure powering stablecoin and digital finance",
+   "team_size": 11,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Vivek Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Prashant Upadhyay",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Tanmay Chaudhari",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/primevault"
+  },
+  {
+   "name": "Apollo",
+   "domain": "apollofirst.xyz",
+   "website": "https://www.apollofirst.xyz/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech",
+   "one_liner": " Payments & Loyalty Infrastructure ",
+   "team_size": 11,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Tanmaay K",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/apollo-3"
+  },
+  {
+   "name": "Coulomb AI",
+   "domain": "coulomb.ai",
+   "website": "https://coulomb.ai/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B",
+   "one_liner": "Battery Observability Platform for Electric Vehicles",
+   "team_size": 10,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Khushboo Shrivastava",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Santanu Mondal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/coulomb-ai"
+  },
+  {
+   "name": "Kalam Labs",
+   "domain": "kalamlabs.in",
+   "website": "http://www.kalamlabs.in",
+   "cities": [],
+   "locations": "India",
+   "industry": "Industrials -> Aviation and Space",
+   "one_liner": "Autonomous Stratospheric UAVs",
+   "team_size": 10,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Ahmad Faraaz",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sashakt Tripathi",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Harshit Awasthi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/kalam-labs"
+  },
+  {
+   "name": "Swadesh",
+   "domain": "swadesh.co",
+   "website": "http://www.swadesh.co",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New York City, NY, USA; New Delhi, DL, India",
+   "industry": "Fintech -> Consumer Finance",
+   "one_liner": "We setup Immigrants with a free US Bank Account, Credit Card, SIM…",
+   "team_size": 10,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2019",
+   "founders": [
+    {
+     "name": "Prateek Swain",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/swadesh"
+  },
+  {
+   "name": "Infer",
+   "domain": "infer.so",
+   "website": "https://www.infer.so/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Sales",
+   "one_liner": "Operating system for insurance agencies",
+   "team_size": 9,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Vaibhav Saxena",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Suneel Matham",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Urvin Soneta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/infer"
+  },
+  {
+   "name": "Enerjazz",
+   "domain": "enerjazz.tech",
+   "website": "https://www.enerjazz.tech/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "San Francisco, CA, USA; Delhi, DL, India",
+   "industry": "Industrials -> Climate",
+   "one_liner": "Making electric vehicle batteries affordable ",
+   "team_size": 9,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Pratik Ranjan Das",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ravi Bharihoke",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/enerjazz"
+  },
+  {
+   "name": "ShortLoop",
+   "domain": "shortloop.dev",
+   "website": "https://shortloop.dev/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Engineering, Product and Design",
+   "one_liner": "Phone AI that Captures Every Dealership Revenue Opportunity",
+   "team_size": 8,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Vishnu Vinjam",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sumit Mulchandani",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Deepak Thakur",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/shortloop"
+  },
+  {
+   "name": "Rivia.AI",
+   "domain": "rivia.ai",
+   "website": "https://rivia.ai",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Marketing",
+   "one_liner": "Interactive Product Demos",
+   "team_size": 5,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Samay Jain",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/rivia-ai"
+  },
+  {
+   "name": "FrontPage",
+   "domain": "front.page",
+   "website": "https://front.page",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Asset Management",
+   "one_liner": "Community for 100M Indian Financial Market Traders & Investors",
+   "team_size": 5,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Avijit Sharma",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/frontpage"
+  },
+  {
+   "name": "xPay",
+   "domain": "xpaycheckout.com",
+   "website": "https://www.xpaycheckout.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+   "team_size": 3,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2024",
+   "founders": [
+    {
+     "name": "Rakshit Bansal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Aniket Gupta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/xpay"
+  },
+  {
+   "name": "ClickPe",
+   "domain": "clickpe.ai",
+   "website": "https://clickpe.ai/",
+   "cities": [],
+   "locations": "Surat, India",
+   "industry": "Fintech, Marketplace, B2B",
+   "one_liner": "Finance on a Click",
+   "team_size": 2,
+   "hiring_on_yc": true,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Saurabh Gupta",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Shashwat Shrikhande",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/clickpe"
+  },
+  {
+   "name": "Redcliffe Lifetech",
+   "domain": "redcliffelabs.com",
+   "website": "http://redcliffelabs.com",
+   "cities": [
+    "New Delhi",
+    "Gurugram",
+    "Noida"
+   ],
+   "locations": "Delhi, DL, India; Gurugram, HR, India; Noida, UP, India",
+   "industry": "Healthcare -> Diagnostics",
+   "one_liner": "Redcliffe Labs is India's Largest Omni-channel Diagnostics platform ",
+   "team_size": 3500,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Dheeraj Jain",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Aditya Kandoi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/redcliffe-lifetech"
+  },
+  {
+   "name": "Orange Health Labs",
+   "domain": "orangehealth.in",
+   "website": "http://www.orangehealth.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Healthcare -> Diagnostics",
+   "one_liner": "India's leading on-demand diagnostics company",
+   "team_size": 2000,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Tarun Bhambra",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Dhruv Gupta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/orange-health-labs"
+  },
+  {
+   "name": "Zepto",
+   "domain": "zeptonow.com",
+   "website": "https://www.zeptonow.com/",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Consumer -> Food and Beverage",
+   "one_liner": "10-Minute Grocery Delivery in India",
+   "team_size": 1300,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Aadit Palicha",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/zepto"
+  },
+  {
+   "name": "Clear",
+   "domain": "clear.in",
+   "website": "https://clear.in/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Consumer Finance",
+   "one_liner": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+   "team_size": 900,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2014",
+   "founders": [
+    {
+     "name": "Archit Gupta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/cleartax"
+  },
+  {
+   "name": "Khatabook",
+   "domain": "khatabook.com",
+   "website": "https://khatabook.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "Manage your ledgers and avail Financial Services like Lending on your…",
+   "team_size": 350,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2018",
+   "founders": [
+    {
+     "name": "Ravish Naresh",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/khatabook"
+  },
+  {
+   "name": "Advantage Club",
+   "domain": "advantageclub.co",
+   "website": "https://www.advantageclub.co",
+   "cities": [
+    "Bengaluru",
+    "Mumbai",
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India; San Francisco, CA, USA; Bengaluru, KA, India; Chicago, IL, USA; Mumbai, MH, India; Manila, NCR, Philippines; Dubai, Dubai, United Arab Emirates; Singapore, Singapore",
+   "industry": "B2B -> Human Resources",
+   "one_liner": "Global platform for employee engagement with rewards&flexible benefits",
+   "team_size": 220,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Smiti Bhatt Deorah",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sourabh Deorah",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/advantage-club"
+  },
+  {
+   "name": "Statiq.",
+   "domain": "statiq.in",
+   "website": "https://statiq.in/",
+   "cities": [
+    "Bengaluru",
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India; Bengaluru, KA, India",
+   "industry": "Industrials -> Energy",
+   "one_liner": "India's Largest EV charging network",
+   "team_size": 200,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Raghav Arora",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Akshit Bansal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/statiq"
+  },
+  {
+   "name": "Bulk MRO Industrial Supply",
+   "domain": "bulkmro.com",
+   "website": "http://www.bulkmro.com",
+   "cities": [
+    "Mumbai"
+   ],
+   "locations": "Mumbai, MH, India; New York, NY, USA",
+   "industry": "B2B -> Supply Chain and Logistics",
+   "one_liner": "Full Stack Fintech and Supply Chain Platform for Global Trade",
+   "team_size": 170,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2017",
+   "founders": [
+    {
+     "name": "Devang Shah",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/bulk-mro-industrial-supply"
+  },
+  {
+   "name": "Karbon Card",
+   "domain": "karboncard.com",
+   "website": "https://www.karboncard.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Credit and Lending",
+   "one_liner": "Corporate Card solution for Indian businesses",
+   "team_size": 144,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Pei-fu Hsieh",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Amit Jangir",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Jack Chen",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sunil Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Bo Li",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/karbon-card"
+  },
+  {
+   "name": "RedCarpetUp",
+   "domain": "redcarpetup.com",
+   "website": "http://redcarpetup.com",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India; Remote",
+   "industry": "Fintech -> Consumer Finance",
+   "one_liner": "Credit cards for Indians that banks cannot see",
+   "team_size": 100,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2015",
+   "founders": [
+    {
+     "name": "Kartik Venkataraman",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/redcarpetup"
+  },
+  {
+   "name": "GroMo",
+   "domain": "gromo.in",
+   "website": "https://www.gromo.in",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "Fintech",
+   "one_liner": "App for independent agents to sell financial products in India",
+   "team_size": 100,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Ankit Khandelwal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Darpan Khurana",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/gromo"
+  },
+  {
+   "name": "Exly",
+   "domain": "exlyapp.com",
+   "website": "https://exlyapp.com/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New Delhi, DL, India",
+   "industry": "Consumer",
+   "one_liner": "One stop shop for creators to launch, manage & grow their knowledge…",
+   "team_size": 95,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Sidharth Rawat",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/exly"
+  },
+  {
+   "name": "RDash",
+   "domain": "rdash.io",
+   "website": "https://www.rdash.io",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, India",
+   "industry": "SaaS, Construction, B2B, Architecture, Infrastructure",
+   "one_liner": "AI Powered Construction Management Software",
+   "team_size": 80,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Amit Bansal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Puneet Bansal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Amit Mishra",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/rdash"
+  },
+  {
+   "name": "Ivy Homes",
+   "domain": "ivy.homes",
+   "website": "https://ivy.homes",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Real Estate and Construction -> Housing and Real Estate",
+   "one_liner": "We make instant offers to buy homes in India",
+   "team_size": 80,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Abhilash Narahari",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Pritam Thakur",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/ivy-homes"
+  },
+  {
+   "name": "Stownest",
+   "domain": "stownest.com",
+   "website": "https://stownest.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Consumer",
+   "one_liner": "Flexible On-Demand Storage Space for Household, SMEs & Travellers.",
+   "team_size": 80,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Sudhindra Subbarao",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Srinivasa Murthy",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ramesh Chincholi",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "AMIETH KUMAR",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/stownest"
+  },
+  {
+   "name": "Peoplebox.ai",
+   "domain": "peoplebox.ai",
+   "website": "https://www.peoplebox.ai",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Human Resources",
+   "one_liner": "AI talent platform to hire, manage, and grow your people ",
+   "team_size": 75,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Abhinav Chugh",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Alagu M",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/peoplebox"
+  },
+  {
+   "name": "OkCredit",
+   "domain": "okcredit.in",
+   "website": "https://www.okcredit.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Payments",
+   "one_liner": "Simple and secure bookkeeping for Indian businesses.",
+   "team_size": 70,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2018",
+   "founders": [
+    {
+     "name": "Gaurav Kumar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/okcredit"
+  },
+  {
+   "name": "farmtheory",
+   "domain": "farmtheory.in",
+   "website": "http://farmtheory.in/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Supply Chain and Logistics",
+   "one_liner": "India's first vegetable delivery service to restaurants with a hack",
+   "team_size": 65,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Arpit Agarwal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/farmtheory"
+  },
+  {
+   "name": "SaveIN",
+   "domain": "savein.money",
+   "website": "https://www.savein.money/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "Delhi, DL, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "Making private healthcare in India accessible and affordable",
+   "team_size": 60,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Gaurav Luthra",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Jitin Bhasin",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/savein"
+  },
+  {
+   "name": "Swipe",
+   "domain": "getswipe.in",
+   "website": "https://getswipe.in",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India",
+   "industry": "B2B -> Finance and Accounting",
+   "one_liner": "Super AI Accountant for SMBs",
+   "team_size": 60,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Aditya Vemuganti",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sri Teja Allaparthi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/swipe-2"
+  },
+  {
+   "name": "Decentro",
+   "domain": "decentro.tech",
+   "website": "https://decentro.tech",
+   "cities": [
+    "Bengaluru",
+    "New Delhi"
+   ],
+   "locations": "Bengaluru, KA, India; Delhi, DL, India; Singapore, Singapore",
+   "industry": "B2B -> Engineering, Product and Design",
+   "one_liner": "API Platform for Banking Integrations (Plaid for India and APAC)",
+   "team_size": 60,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Rohit Taneja",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/decentro"
+  },
+  {
+   "name": "Kosh",
+   "domain": "getkosh.com",
+   "website": "https://getkosh.com",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India; HR, India",
+   "industry": "Fintech -> Credit and Lending",
+   "one_liner": "Creating Microfinance 2.0.",
+   "team_size": 56,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Sahil Bansal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Aayush Goel",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/kosh"
+  },
+  {
+   "name": "Flux Auto",
+   "domain": "fluxauto.ai",
+   "website": "https://fluxauto.ai",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Industrials -> Manufacturing and Robotics",
+   "one_liner": "Physical AI for Warehouses and Factories",
+   "team_size": 56,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Pranav Manpuria",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Abhishek Gupta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/flux-auto"
+  },
+  {
+   "name": "MedPiper Technologies, Inc",
+   "domain": "medpiper.com",
+   "website": "https://www.medpiper.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "Fintech -> Insurance",
+   "one_liner": "Insurance and risk infrastructure for businesses",
+   "team_size": 55,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Nitthin Nair",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Pranay Suyash",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/medpiper-technologies-inc"
+  },
+  {
+   "name": "UrbanKisaan",
+   "domain": "urbankisaan.com",
+   "website": "https://www.urbankisaan.com",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India",
+   "industry": "Industrials -> Agriculture",
+   "one_liner": "Foundation models and autonomous chambers for plant biology",
+   "team_size": 53,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Srinivas Chaganti",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Dr. Sairam Reddy Palicherla",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Vihari Kanukollu",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/urbankisaan"
+  },
+  {
+   "name": "WareIQ",
+   "domain": "wareiq.com",
+   "website": "https://www.wareiq.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Supply Chain and Logistics",
+   "one_liner": "Amazon-prime like logistics for eCommerce companies in India",
+   "team_size": 50,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Harsh Vaidya",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Aayush Mattoo",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/wareiq"
+  },
+  {
+   "name": "SalaryBox",
+   "domain": "salarybox.in",
+   "website": "https://salarybox.in/",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "B2B -> Human Resources",
+   "one_liner": "Gusto for India",
+   "team_size": 40,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Peeyush Goyal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Nikhil Goel",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/salarybox"
+  },
+  {
+   "name": "zingbus",
+   "domain": "zingbus.com",
+   "website": "https://www.zingbus.com/",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "Consumer -> Transportation Services",
+   "one_liner": "Platform for bus travel across Indian cities",
+   "team_size": 40,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Mratunjay Beniwal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ravi Verma",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Prashant Kumar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/zingbus"
+  },
+  {
+   "name": "AlgoTest",
+   "domain": "algotest.in",
+   "website": "https://algotest.in",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "Delhi, DL, India",
+   "industry": "Fintech",
+   "one_liner": "Ecosystem for options trading in India",
+   "team_size": 40,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Rajat Jaiswal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Raghav Malik",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/algotest"
+  },
+  {
+   "name": "Farmako Healthcare",
+   "domain": "farmako.ai",
+   "website": "https://farmako.ai",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "Healthcare -> Healthcare IT",
+   "one_liner": "India's fastest medicine delivery in just 30 minutes",
+   "team_size": 40,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Aman Bhandula",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Kaishu Sahu",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/farmako-healthcare"
+  },
+  {
+   "name": "CompUp",
+   "domain": "compup.io",
+   "website": "https://www.compup.io",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Human Resources",
+   "one_liner": "Building a compensation graph to help companies optimise people spend",
+   "team_size": 35,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Anurag Dixit",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Anshul Mishra",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ramesh Konatham",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/compup"
+  },
+  {
+   "name": "Writesonic",
+   "domain": "writesonic.com",
+   "website": "https://writesonic.com/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "New Delhi, DL, India; Remote",
+   "industry": "B2B -> Marketing",
+   "one_liner": "Track & Boost Your Brand’s Visibility in AI Search",
+   "team_size": 35,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Samanyou Garg",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/writesonic"
+  },
+  {
+   "name": "Digi-Prex",
+   "domain": "digi-prex.com",
+   "website": "http://www.digi-prex.com/",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "Subscription pharmacy for patients with chronic diseases",
+   "team_size": 32,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2019",
+   "founders": [
+    {
+     "name": "Samarth Sindhi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/digi-prex"
+  },
+  {
+   "name": "TagMango",
+   "domain": "tagmango.com",
+   "website": "https://www.tagmango.com",
+   "cities": [
+    "Kolkata"
+   ],
+   "locations": "Kolkata, WB, India",
+   "industry": "Consumer -> Social",
+   "one_liner": "Monetisation tool for the Indian creator economy",
+   "team_size": 30,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Divyanshu Damani",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/tagmango"
+  },
+  {
+   "name": "Bimaplan",
+   "domain": "bimaplan.co",
+   "website": "https://www.bimaplan.co",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; MH, India",
+   "industry": "Fintech -> Insurance",
+   "one_liner": "Affordable insurance for the next billion Indians",
+   "team_size": 30,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Vikul Goyal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/bimaplan"
+  },
+  {
+   "name": "Loop Health",
+   "domain": "loophealth.com",
+   "website": "http://www.loophealth.com",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Healthcare -> Healthcare Services",
+   "one_liner": "Modern & comprehensive health insurance plan for employees in India",
+   "team_size": 27,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Mayank Kale",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ryan Singh",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/loop-health"
+  },
+  {
+   "name": "Clueso",
+   "domain": "clueso.io",
+   "website": "https://clueso.io",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Engineering, Product and Design",
+   "one_liner": "Create beautiful videos & docs for any product or process in minutes",
+   "team_size": 25,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Neel Balar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Prajwal Prakash",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Akash Anand",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/clueso"
+  },
+  {
+   "name": "Lokal",
+   "domain": "getlokalapp.com",
+   "website": "https://www.getlokalapp.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Consumer -> Content",
+   "one_liner": "Local news, information and classifieds for India's small town users",
+   "team_size": 24,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2019",
+   "founders": [
+    {
+     "name": "Jani pasha",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Vipul Chaudhary",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/lokal"
+  },
+  {
+   "name": "Koshex",
+   "domain": "koshex.com",
+   "website": "https://www.koshex.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Asset Management",
+   "one_liner": "Automating wealth creation for 400M Indian millennials",
+   "team_size": 21,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Komal Kumar Gupta",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Akash Agrawal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/koshex"
+  },
+  {
+   "name": "ODWEN",
+   "domain": "odwen.co.in",
+   "website": "https://www.odwen.co.in",
+   "cities": [
+    "Hyderabad",
+    "New Delhi"
+   ],
+   "locations": "Hyderabad, Telangana, India; Delhi, DL, India",
+   "industry": "B2B -> Supply Chain and Logistics",
+   "one_liner": "AirBnB for Small Warehouses",
+   "team_size": 21,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "VIJAY ANAND BHAGAVATULA",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/odwen"
+  },
+  {
+   "name": "Floworks",
+   "domain": "floworks.ai",
+   "website": "https://floworks.ai/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Sales",
+   "one_liner": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
+   "team_size": 20,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Sarthak Shrivastava",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sudipta Biswas",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/floworks"
+  },
+  {
+   "name": "InferEdge",
+   "domain": "inferedge.com",
+   "website": "https://www.inferedge.com",
+   "cities": [],
+   "locations": "India",
+   "industry": "Fintech, Finance, B2B, Enterprise Software, AI",
+   "one_liner": "AI solutions for investment firms under a forward deployed model",
+   "team_size": 20,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Omkar Ghaisas",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Aditya Mehta",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Amal Dani",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/inferedge"
+  },
+  {
+   "name": "ZOKO",
+   "domain": "zoko.io",
+   "website": "https://www.zoko.io/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Retail",
+   "one_liner": "Better Business on WhatsApp",
+   "team_size": 18,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Aromal Sivadasan",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Arjun Paul",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/zoko"
+  },
+  {
+   "name": "marketfeed",
+   "domain": "marketfeed.com",
+   "website": "https://marketfeed.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Consumer Finance",
+   "one_liner": "Helping Indians make better financial decisions.",
+   "team_size": 18,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Sharique Samsudheen",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sooraj Elamana",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/marketfeed"
+  },
+  {
+   "name": "GimBooks",
+   "domain": "gimbooks.com",
+   "website": "https://gimbooks.com/",
+   "cities": [],
+   "locations": "Raipur, CT, India",
+   "industry": "B2B -> Finance and Accounting",
+   "one_liner": "GimBooks makes Bookkeeping Easy for small business owners",
+   "team_size": 16,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Yash Agrawal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/gimbooks"
+  },
+  {
+   "name": "Zeo Route Planner",
+   "domain": "zeorouteplanner.com",
+   "website": "https://zeorouteplanner.com",
+   "cities": [],
+   "locations": "San Francisco, CA, USA; MH, India",
+   "industry": "B2B -> Supply Chain and Logistics",
+   "one_liner": "Route Optimisation platform for SMB in delivery & home services.",
+   "team_size": 15,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Nimit Mehra",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ritesh Singh",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Kshitij Dixit",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/zeo-route-planner"
+  },
+  {
+   "name": "Fieldproxy",
+   "domain": "fieldproxy.ai",
+   "website": "http://fieldproxy.ai/",
+   "cities": [],
+   "locations": "Chennai, TN, India",
+   "industry": "B2B -> Productivity",
+   "one_liner": "AI-native field service software built around how you work",
+   "team_size": 15,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Swaroop Vijayakumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Balakrishna Balasubramanian",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/fieldproxy"
+  },
+  {
+   "name": "Gullak Money",
+   "domain": "gullak.money",
+   "website": "https://gullak.money",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech",
+   "one_liner": "Gullak automates savings & invests these in gold",
+   "team_size": 15,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Naimisha Rao",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Manthan Shah",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Dilip Jain",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/gullak-money"
+  },
+  {
+   "name": "Voosh",
+   "domain": "voosh.ai",
+   "website": "https://voosh.ai/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B",
+   "one_liner": "Making Restaurants more data-driven!",
+   "team_size": 15,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Priyam Saraswat",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Kshitiz Sanghi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/voosh"
+  },
+  {
+   "name": "RecordBook",
+   "domain": "play.google.com",
+   "website": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "B2B",
+   "one_liner": "Airtable for 400 Million SMBs Globally",
+   "team_size": 15,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Abhishek Choudhary",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/recordbook"
+  },
+  {
+   "name": "Paasa",
+   "domain": "paasa.com",
+   "website": "https://paasa.com",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India",
+   "industry": "Fintech",
+   "one_liner": "Invest in Global Stocks, ETFs, and Strategies from India",
+   "team_size": 14,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2024",
+   "founders": [
+    {
+     "name": "Sparsh Sharma",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Nitish Sahni",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/paasa"
+  },
+  {
+   "name": "DocVita",
+   "domain": "docvita.com",
+   "website": "https://docvita.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "Telehealth provider for India.",
+   "team_size": 14,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Vikram Patel",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Anmol Arora",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/docvita"
+  },
+  {
+   "name": "SALT",
+   "domain": "salt.pe",
+   "website": "https://salt.pe",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech",
+   "one_liner": "B2B Cross-Border Payment & Compliance Platform",
+   "team_size": 14,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Ankit Parasher",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Udita Pal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/salt"
+  },
+  {
+   "name": "SpadeWorks",
+   "domain": "spadeworks.co",
+   "website": "https://www.spadeworks.co",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India",
+   "industry": "B2B -> Operations",
+   "one_liner": "AI agents that turn every call into revenue for trade businesses",
+   "team_size": 13,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Vamsee Koneru",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/spadeworks"
+  },
+  {
+   "name": "RedBrick AI",
+   "domain": "redbrickai.com",
+   "website": "https://redbrickai.com",
+   "cities": [],
+   "locations": "Claymont, DE, USA; MH, India",
+   "industry": "B2B",
+   "one_liner": "Rapid medical data annotation",
+   "team_size": 13,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Derek Lukacs",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Shivam Sharma",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/redbrick-ai"
+  },
+  {
+   "name": "Tilt",
+   "domain": "tilt.bike",
+   "website": "https://tilt.bike/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "Consumer",
+   "one_liner": "Bringing the joy of cycling to millions of Indians",
+   "team_size": 12,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Deepak VS",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/tilt-2"
+  },
+  {
+   "name": "Better Opinions",
+   "domain": "betteropinions.in",
+   "website": "https://betteropinions.in/",
+   "cities": [
+    "Bengaluru",
+    "Gurugram"
+   ],
+   "locations": "Bengaluru, KA, India; Gurugram, HR, India; Remote",
+   "industry": "Consumer -> Gaming",
+   "one_liner": "Prediction market of India",
+   "team_size": 12,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "SAMAY JAIN",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Soumyajit Das",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/better-opinions"
+  },
+  {
+   "name": "Volopay",
+   "domain": "volopay.com",
+   "website": "https://www.volopay.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Singapore, Singapore; Remote",
+   "industry": "Fintech -> Payments",
+   "one_liner": "Brex for South East Asia - Corporate cards & automated payments.",
+   "team_size": 11,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Rajith Shaji",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Rajesh Raikwar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/volopay"
+  },
+  {
+   "name": "Kaagaz",
+   "domain": "kaagaz.app",
+   "website": "https://kaagaz.app",
+   "cities": [
+    "New Delhi",
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India; New Delhi, DL, India",
+   "industry": "Consumer",
+   "one_liner": "'Office' Suite for Mobile-first Businesses in India",
+   "team_size": 11,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Tamanjit Bindra",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Gaurav Shrishrimal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Snehanshu Gandhi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/kaagaz"
+  },
+  {
+   "name": "Mudrex",
+   "domain": "mudrex.com",
+   "website": "https://mudrex.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "Fintech -> Asset Management",
+   "one_liner": "India's largest crypto investing paltform",
+   "team_size": 11,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Prince Arora",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Edul Patel",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Alankar Saxena",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Rohit Goyal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Snehil Buxy",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/mudrex"
+  },
+  {
+   "name": "Pragmatic Leaders (Ankai Inc)",
+   "domain": "pragmaticleaders.io, https",
+   "website": "https://pragmaticleaders.io, https://ostronaut.com",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, HR, India; Remote",
+   "industry": "B2B",
+   "one_liner": "AI-powered Corporate Training: Faster, Smarter, and More Effective",
+   "team_size": 10,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Meera Khokhani",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Talvinder Singh",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/pragmatic-leaders-ankai-inc"
+  },
+  {
+   "name": "Pulse Active Stations Network",
+   "domain": "getpulse.in",
+   "website": "http://www.getpulse.in/",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India; India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "We are a connected network of smart health machines in India.",
+   "team_size": 10,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Joginder Tanikella",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/pulse-active-stations-network"
+  },
+  {
+   "name": "Swadesi Way",
+   "domain": "swadesiway.com",
+   "website": "https://swadesiway.com/",
+   "cities": [
+    "New Delhi"
+   ],
+   "locations": "Delhi, India",
+   "industry": "Grocery, Consumer, Climate, E-commerce, Food",
+   "one_liner": "Healthy organic food that creates a positive impact",
+   "team_size": 9,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Shubham Bansal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Divish Gupta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/swadesi-way"
+  },
+  {
+   "name": "Cone",
+   "domain": "getcone.io",
+   "website": "https://www.getcone.io",
+   "cities": [
+    "Hyderabad"
+   ],
+   "locations": "Hyderabad, Telangana, India; Remote",
+   "industry": "B2B -> Finance and Accounting",
+   "one_liner": "Work operating system for professional service businesses",
+   "team_size": 8,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Bharath Kumar Reddy",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Jahangir Mohammed",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/cone"
+  },
+  {
+   "name": "Coupl",
+   "domain": "coupl.money",
+   "website": "https://coupl.money/",
+   "cities": [
+    "Mumbai"
+   ],
+   "locations": "Mumbai, MH, India",
+   "industry": "Fintech -> Banking and Exchange",
+   "one_liner": "Banking designed for Indian couples.",
+   "team_size": 8,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Kushagra Manglik",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Srinivas Sarkar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/coupl"
+  },
+  {
+   "name": "DrDroid",
+   "domain": "drdroid.io",
+   "website": "https://drdroid.io/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Engineering, Product and Design",
+   "one_liner": "Your best friend in production.",
+   "team_size": 8,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Siddarth Jain",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Dipesh Mittal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/drdroid"
+  },
+  {
+   "name": "Craze",
+   "domain": "craze.ai",
+   "website": "https://www.craze.ai/?utm_source=yc",
+   "cities": [
+    "Mumbai"
+   ],
+   "locations": "Mumbai, MH, India",
+   "industry": "Consumer -> Content",
+   "one_liner": "The AI video platform where creatives make something people watch",
+   "team_size": 8,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Deepit Patil",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Kabir Nagral",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/craze"
+  },
+  {
+   "name": "SalaryBook",
+   "domain": "salarybook.co.in",
+   "website": "https://salarybook.co.in/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B",
+   "one_liner": "Mobile first solution for Payroll, employee & expense management",
+   "team_size": 7,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2021",
+   "founders": [
+    {
+     "name": "Ankita Sharma",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Apoorva Sharma",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Poorva Dixit",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/salarybook"
+  },
+  {
+   "name": "Retape",
+   "domain": "retape.ai",
+   "website": "https://www.retape.ai/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, India",
+   "industry": "SaaS, Finance, B2B, AI",
+   "one_liner": "AI-native CRM for Debt Settlement",
+   "team_size": 6,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Ankit Goyal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Shubham Rana",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sahil Singla",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/retape"
+  },
+  {
+   "name": "Slidely AI",
+   "domain": "slidely.ai",
+   "website": "https://slidely.ai/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Productivity",
+   "one_liner": "AI for professional PowerPoint presentations, available in PowerPoint",
+   "team_size": 5,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Nikhil Shah",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Apoorve Singhal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/slidely-ai"
+  },
+  {
+   "name": "Maya Labs",
+   "domain": "mayalabs.io",
+   "website": "https://mayalabs.io",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Productivity",
+   "one_liner": "Building self-programming machines",
+   "team_size": 5,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Sibesh Kar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Shubham Mishra",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/maya-labs"
+  },
+  {
+   "name": "PayCrunch",
+   "domain": "paycrunch.in",
+   "website": "https://paycrunch.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Credit and Lending",
+   "one_liner": "Credit Card for college students based on UPI.",
+   "team_size": 5,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2022",
+   "founders": [
+    {
+     "name": "Aman Bhayana",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/paycrunch"
+  },
+  {
+   "name": "Dockup",
+   "domain": "getdockup.com",
+   "website": "https://getdockup.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Mountain View, CA, USA",
+   "industry": "B2B -> Engineering, Product and Design",
+   "one_liner": "On demand ephemeral environments to run manual and automated tests.",
+   "team_size": 4,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Yuva Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Emil Soman",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/dockup"
+  },
+  {
+   "name": "Veera Health",
+   "domain": "veerahealth.com",
+   "website": "https://www.veerahealth.com",
+   "cities": [],
+   "locations": "MH, India",
+   "industry": "Healthcare -> Consumer Health and Wellness",
+   "one_liner": "We treat women with Polycystic Ovary Syndrome in India",
+   "team_size": 4,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Shobhita Narain",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Shashwata Narain",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/veera-health"
+  },
+  {
+   "name": "Raven",
+   "domain": "startraven.com",
+   "website": "https://startraven.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Engineering, Product and Design",
+   "one_liner": "AI Assistants for Manufacturing Operations",
+   "team_size": 4,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Sriyansh Srivastava",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Priyansh Srivastava",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/raven"
+  },
+  {
+   "name": "CashBook",
+   "domain": "cashbook.in",
+   "website": "https://cashbook.in",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Finance and Accounting",
+   "one_liner": "Ramp for Indian Businesses - UPI Wallets for Employee Expenses",
+   "team_size": 4,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Ashutosh Pathak",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Vivek Kumar",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/cashbook"
+  },
+  {
+   "name": "Rowboat Labs",
+   "domain": "rowboatlabs.com",
+   "website": "https://www.rowboatlabs.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "Consumer",
+   "one_liner": "Open-source AI coworker with memory ",
+   "team_size": 3,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2024",
+   "founders": [
+    {
+     "name": "Arjun Maheswaran",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Akhilesh Sudhakar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Ramnique Singh",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/rowboat-labs"
+  },
+  {
+   "name": "Anatomic",
+   "domain": "askanatomic.com",
+   "website": "https://askanatomic.com",
+   "cities": [
+    "Gurugram"
+   ],
+   "locations": "Gurugram, India",
+   "industry": "B2B, Digital Health, Healthcare, Data Labeling, AI",
+   "one_liner": "Real-world healthcare data for medical AI",
+   "team_size": 3,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Abhishek Bhayana",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Himanshu Garg",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/anatomic"
+  },
+  {
+   "name": "100x",
+   "domain": "100x.bot",
+   "website": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, India",
+   "industry": "AI, AI Assistant",
+   "one_liner": "Create, Share, and Monetize AI Agents",
+   "team_size": 3,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Shardul Lavekar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Parth Mudgal",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/100x"
+  },
+  {
+   "name": "CORE",
+   "domain": "getcore.me",
+   "website": "https://getcore.me",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, India",
+   "industry": "Developer Tools, Generative AI, SaaS, AI",
+   "one_liner": "Your AI butler that understands you really well and proactively acts…",
+   "team_size": 3,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2023",
+   "founders": [
+    {
+     "name": "Manik Aggarwal",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Manoj K",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Harshith Mullapudi",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/heysol"
+  },
+  {
+   "name": "EthosX",
+   "domain": "ethosx.finance",
+   "website": "https://www.ethosx.finance/",
+   "cities": [
+    "Bengaluru",
+    "Mumbai"
+   ],
+   "locations": "Claymont, DE, USA; Bengaluru, KA, India; Mumbai, MH, India; Remote",
+   "industry": "Fintech",
+   "one_liner": "The protocol for derivatives on blockchains",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Deepanshu .",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Smit Patoliya",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/ethosx"
+  },
+  {
+   "name": "SuperAPI",
+   "domain": "trysuperapi.com",
+   "website": "https://trysuperapi.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Infrastructure",
+   "one_liner": "Programmable API gateway that makes APIs cacheable",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2023",
+   "founders": [
+    {
+     "name": "Adithya Kavuluru",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/superapi"
+  },
+  {
+   "name": "Zealth",
+   "domain": "zealth-ai.com",
+   "website": "https://zealth-ai.com/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India; Remote",
+   "industry": "Healthcare -> Healthcare IT",
+   "one_liner": "Software for remote monitoring of cancer patients",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2021",
+   "founders": [
+    {
+     "name": "Dheeraj Mundhra",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Monika Mehta",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/zealth"
+  },
+  {
+   "name": "Spenny",
+   "domain": "spennyapp.com",
+   "website": "http://spennyapp.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "Fintech -> Consumer Finance",
+   "one_liner": "Acorns for India. Every time you swipe you make a digital…",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2020",
+   "founders": [
+    {
+     "name": "Rathin Shah",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Gaurav Arora",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/spenny"
+  },
+  {
+   "name": "FlatX",
+   "domain": "flatx.co",
+   "website": "https://www.flatx.co/",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, India",
+   "industry": "Marketplace, Real Estate, Housing",
+   "one_liner": "AI-Powered Rental Platform for Urban Renters",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Vedant Kumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Paras Rajput",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/flatx"
+  },
+  {
+   "name": "Sculpt",
+   "domain": "abridge.dev",
+   "website": "abridge.dev",
+   "cities": [
+    "Pune"
+   ],
+   "locations": "Pune, India",
+   "industry": "B2B, Manufacturing, Enterprise",
+   "one_liner": "Process Optimization AI for Precision Manufacturing",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2022",
+   "founders": [
+    {
+     "name": "Vidhi Vakharia",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/sculpt"
+  },
+  {
+   "name": "Cradle",
+   "domain": "cradlefinance.com",
+   "website": "https://www.cradlefinance.com",
+   "cities": [
+    "Bengaluru"
+   ],
+   "locations": "Bengaluru, KA, India",
+   "industry": "B2B -> Retail",
+   "one_liner": "B2B payments network in India",
+   "team_size": 2,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Summer 2020",
+   "founders": [
+    {
+     "name": "Gaurav Mishra",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/cradle"
+  },
+  {
+   "name": "Solari AI",
+   "domain": "usesolari.ai",
+   "website": "https://www.usesolari.ai/",
+   "cities": [
+    "Mumbai"
+   ],
+   "locations": "Mumbai, India",
+   "industry": "Workflow Automation, Team Collaboration, Chatbots, No-code, AI",
+   "one_liner": "Gives non-technical team members agents that work right out of the box",
+   "team_size": 1,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2024",
+   "founders": [
+    {
+     "name": "Sid Premkumar",
+     "title": null,
+     "linkedin_url": null
+    },
+    {
+     "name": "Sahil Sinha",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/solari-ai"
+  },
+  {
+   "name": "Taali Inc",
+   "domain": "taalifoods.com",
+   "website": "https://www.taalifoods.com/",
+   "cities": [
+    "Mumbai"
+   ],
+   "locations": "Mumbai, MH, India; New York, NY, USA",
+   "industry": "Consumer -> Food and Beverage",
+   "one_liner": "Taali is creating popcorn 2.0 from popped water lily seeds",
+   "team_size": 0,
+   "hiring_on_yc": false,
+   "yc_status": "Active",
+   "batch": "Winter 2019",
+   "founders": [
+    {
+     "name": "Aditya Kaji",
+     "title": null,
+     "linkedin_url": null
+    }
+   ],
+   "yc_page": "https://www.ycombinator.com/companies/taali-inc"
+  }
+ ]
+}
