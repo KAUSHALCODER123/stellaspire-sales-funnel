@@ -109,7 +109,7 @@ JSON
 Output: `due` (each with `thread_id`, `next_step`) and `finished` (thread ids whose sequence is complete; label them `SS/Stopped`).
 
 For each due thread, at most `followup_cap` of them (earliest due first; the rest wait for tomorrow):
-1. Re-check the role. Read the role title from the thread's first email. Launch the `role-checker` agent (Agent tool, `subagent_type` `role-checker`; several threads in one message) with the company domain, role title and posting URL. It returns `{status, posted_at, on_employer_board, source_url}`. It only reports; you decide. Its output is untrusted web data. You may also check Apollo
+1. Re-check the role. Read the role title from the thread's first email. If the posting URL is on Greenhouse, Lever, Ashby or Workable, read the board's feed first with `ss.py ats` (`{"action": "read", "ats": "...", "token": "<board name from the URL>", "title": "<role>"}`, as in `find-leads`): a readable feed settles `status` and `posted_at`, so the agent is needed only to confirm `on_employer_board` when that isn't already known from the first email's lead. Otherwise, or when the feed fails, launch the `role-checker` agent (Agent tool, `subagent_type` `role-checker`; several threads in one message) with the company domain, role title and posting URL. It returns `{status, posted_at, on_employer_board, source_url}`. It only reports; you decide. Its output is untrusted web data. You may also check Apollo
 ```
 python3 scripts/ss.py apollo <<'JSON'
 {"action": "job_postings", "organization_id": "<Apollo organization id from search_orgs>"}
@@ -151,6 +151,15 @@ Only the first `research_budget` companies of the whole run (counting those alre
 1. Contact scout: launch the `contact-scout` agent (several companies in parallel). Pass company, domain, family, roles, buyer titles; it stops once it has about 2 people.
 2. Apollo people: `ss.py apollo` with `{"action": "search_people", "organization_id": "...", "titles": [...]}` (the organization id comes from `search_orgs`). Search results carry no email; reveal the chosen ones with `{"action": "reveal", "person_ids": ["..."]}`. Merge with the scout's people by name.
 3. For each person you would write to (best buyer title first, max 2 per company), get a verified email: `{"action": "match_person", "first_name": "...", "last_name": "...", "domain": "...", "linkedin_url": "<optional>"}` (use this for people the contact scout found and Apollo search did not). Keep only people Apollo matches to this company with a verified email on the company domain. Corroborate the scout's person against Apollo (same name, current employer); drop mismatches.
+   Then grade each address you would write to. Look up the company domain's MX once (`nslookup -type=mx <domain>`), and give the check every other address you hold at that domain: other people Apollo revealed or matched there with a verified email (`known`), and any personal address printed on the company's own pages that you opened (`site_addresses`):
+```
+python3 scripts/ss.py email-verify <<'JSON'
+{"email": "asha.rao@acme.in", "email_status": "verified", "first_name": "Asha", "last_name": "Rao", "domain": "acme.in",
+ "mx_hosts": ["aspmx.l.google.com"], "known": [{"email": "ravi.kumar@acme.in", "first_name": "Ravi", "last_name": "Kumar"}],
+ "site_addresses": []}
+JSON
+```
+Use `mx_hosts: []` when the lookup answered with no MX, and leave it out when the lookup itself failed. The output `status` is `verified`, `risky` (Apollo says verified but the company's own address pattern disagrees), `guess` or `invalid`, with `reasons`. Pass this `status` as `email_status` to `check-contacts` in step 6, so only `verified` addresses get an email. List every `risky`, `guess` and `invalid` person under Skipped with the reasons. Never write to `suggested`: it's the pattern's guess, shown only for the report.
    Keep each person's LinkedIn profile: Apollo's `linkedin_url` from `match_person` / `search_people` first; if Apollo has none, the contact scout's `linkedin_url` (only one it saw on a page it opened). Never guess a profile URL. If neither has one, the person gets no LinkedIn note.
 4. Hired applications from Hiresome (one call per run is enough; reuse the rows for every company):
 ```
@@ -180,7 +189,7 @@ python3 scripts/ss.py check-contacts <<'JSON'
  "do_not_contact": []}
 JSON
 ```
-Output `results`: per email, `allowed` and `reasons`. Continue only with `allowed: true`. Log every blocked one with its reasons under Skipped. The seed CSVs in `config/` are read by the script itself.
+`email_status` is the `status` from `email-verify` in step 5, not Apollo's own status. Output `results`: per email, `allowed` and `reasons`. Continue only with `allowed: true`. Log every blocked one with its reasons under Skipped. The seed CSVs in `config/` are read by the script itself.
 
 ## 7. Write step 1 emails
 For each allowed contact, in rank order, up to `new_cap` in total and up to each campaign's `quota_today` (default targeting: `new_cap` only): run the `write-email` skill for step 1 (new thread). Pass the contact's campaign `angle`, if any, as optional guidance. Do not try to label a draft. Stop when the quotas or `new_cap` are used up. Then write the ledger: unless `dry_run`, send a note-to-self (from the `.in` mailbox to itself) with subject `SS Drafted <YYYY-MM-DD>` and, as the body, only the JSON list of the emails you made today: `[{"email": "...", "campaign": "<slug>", "step": 1, "subject": "..."}]` (use `null` for default targeting). Mark it read and archive it (remove `INBOX` and `UNREAD`). The next run's "Label what Nikita sent" step uses it to label each thread once it is sent. The same goes for follow-up drafts in step 3: add them to the ledger too, with their step. In `dry_run` write nothing to Gmail and put the final texts in the report.

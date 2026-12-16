@@ -1,4 +1,4 @@
-"""IST calendar decisions: send day, warm-up caps, business-day follow-up timing."""
+"""IST calendar decisions: send day, the daily cap, business-day follow-up timing."""
 from datetime import date, datetime, timedelta, timezone
 
 from .config import settings
@@ -10,7 +10,6 @@ except ImportError:  # unknown holiday calendar: never send
 
 IST = timezone(timedelta(hours=5, minutes=30), "IST")  # India has no daylight saving; no tz database needed
 STEP_DELAYS_DAYS = (0, 3, 4, 5, 7)  # business days after the previous email
-WARMUP_CAPS = (30,)  # daily ceiling by full weeks since warmup_start_date; flat 30 (warm-up ramp removed 2026-12-10 at the owner's request)
 STEPS = 5
 
 
@@ -59,8 +58,8 @@ def today(inp: dict) -> dict:
         if days < 0:
             reason = "before_warmup_start"
         week = days // 7
-    ramp = WARMUP_CAPS[max(0, min(week, len(WARMUP_CAPS) - 1))]
-    total = 0 if reason else min(ramp, int(cfg.get("mailbox_daily_cap", 25)))
+    # The daily total is exactly the cap the owner set (no code ceiling, no warm-up ramp; owner's request 2026-12-16).
+    total = 0 if reason else int(cfg.get("mailbox_daily_cap", 25))
     left = max(0, total - int(inp["sent_today"]) - int(inp["drafted_today"]))
     followups = min(int(inp["followups_due"]), left)
     new_cap = left - followups
