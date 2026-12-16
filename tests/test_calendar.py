@@ -72,10 +72,10 @@ def test_import_failure_of_holidays_is_handled(monkeypatch):
         importlib.reload(cal)
 
 
-def test_flat_ceiling_with_no_ramp(set_settings):
-    set_settings(mailbox_daily_cap=30)
+def test_cap_is_exactly_the_owner_setting_with_no_ceiling(set_settings):
+    set_settings(mailbox_daily_cap=120)
     caps = [day(d)["total_cap"] for d in ("2026-11-04", "2026-11-11", "2026-11-18", "2026-11-25", "2026-12-16")]
-    assert caps == [30, 30, 30, 30, 30]
+    assert caps == [120, 120, 120, 120, 120]
     assert day("2026-11-25")["warmup_week"] == 3
 
 

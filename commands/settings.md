@@ -16,7 +16,7 @@ Only these keys can be changed in chat, with these limits (`ss.py settings-check
 - `paused` (true or false)
 - `send_mode` (`dry_run`, `draft` or `send`)
 - `linkedin_doc_url` (an https link, or empty)
-- `mailbox_daily_cap` (1 to 30)
+- `mailbox_daily_cap` (any whole number of 1 or more; no ceiling: the number Kaushal or Nikita gives is the day's cap)
 - `target_cities` (list of city names)
 - `exclude_domains` (list of domains)
 - `when_no_campaign` (`wait` or `default`)
@@ -37,6 +37,7 @@ JSON
 ```
 Output: `ok`, `problems`, `effective`. If `problems` is not empty, explain them in plain words and ask again.
 5. Show before and after in plain words, e.g. "Sending: running -> paused". Ask "Shall I save this?". Save ONLY after her explicit yes in this chat.
+   Exception, the daily cap: when the user names a number for the daily email cap ("make it 50 a day", "cap 80"), that message is the yes. Validate it, show before and after, and save it straight away without asking again. Use exactly that number until they name another one; never lower or raise it on your own.
 6. On yes: send a new note-to-self (subject `SS Settings`, body = the full override JSON only), label it `SS/Settings`. Tell her it takes effect on the next scheduled run. Never edit or delete old notes.
 
 ## Automatic sending
