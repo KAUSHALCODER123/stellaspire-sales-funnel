@@ -134,12 +134,19 @@ python3 scripts/ss.py imported-leads <<'JSON'
 JSON
 ```
   Use twice the campaign's `quota_today` as `limit`. `candidates` are leads whose role is still recent enough (listed by the employer's own board first, then the newest), each with `company`, `segment`, `contact` (verified email, LinkedIn profile) and `role` (`title`, `url`, `posted_at`, `on_employer_board`). `skipped` says why the others are out (`stale`, `undated`, `not_hireable`); report them. Confirm each candidate's role is still open with the `role-checker` agent (company domain, role title, role `url`) and drop it if `status` is `closed`. These leads skip the `research-account` skill and step 5 items 1 to 3, because the contact is already known and verified. Go on with step 5 item 4 (the Hiresome proof), then step 6.
+- A campaign whose `source` is `yc` (YC companies with an India presence, listed in `config/yc-companies.json`): the companies are known, so do not search for them. Ask the script which are left:
+```
+python3 scripts/ss.py yc-companies <<'JSON'
+{"limit": 10, "skip_domains": []}
+JSON
+```
+  Use the campaign's `quota_today` times 3 as `limit`, capped by `research_budget`. Pass every domain that already has an `SS/*` thread in Gmail as `skip_domains`. `candidates` come hiring-on-YC first, then target cities, then the biggest teams; each has `name`, `domain`, `cities`, `industry`, `one_liner`, `batch` and `founders` (names and LinkedIn links from YC; founder emails are not in the file). For each one, find its live roles as in the `find-leads` skill step 3 (Apollo `search_orgs` by domain, then `job_postings`, then `role-check`); a company with no fresh, hireable role is dropped (`no_recent_matching_role`). Keep the campaign slug with every company that survives, then run the `research-account` skill and step 5 on it as for a searched lead. Use the founders as a lead for the contact search, but only a verified Apollo email on the company domain counts.
 - Otherwise, for each campaign in `active` whose `source` is `search` (highest `priority` first, as returned), run the `find-leads` skill with that campaign's `families`, `cities`, `industries`, `headcount` and `seniority`. Do nothing for a campaign whose `quota_today` is 0. Stop that campaign's search once you have enough companies to fill its `quota_today`. Keep the campaign slug with every company found.
 
 Then, for search campaigns only, the `research-account` skill on the output. The result is a ranked list of companies (P0 > P1 > P2, DQ dropped) with their verified roles. Enough companies means about `companies_per_new_email` (3) per email still to write, since many fall out at the contact and check steps, but never more than `research_budget` companies researched in total. Pass `research_budget` to `find-leads` and `research-account`.
 
 ## 5. Research contacts and proof
-Imported leads skip items 1 to 3 below: their contact is already known and verified. They only need item 4.
+Imported leads skip items 1 to 3 below: their contact is already known and verified. They only need item 4. YC leads go through every item.
 Only the first `research_budget` companies of the whole run (counting those already researched in step 4) get a contact scout. For each company in rank order:
 1. Contact scout: launch the `contact-scout` agent (several companies in parallel). Pass company, domain, family, roles, buyer titles; it stops once it has about 2 people.
 2. Apollo people: `ss.py apollo` with `{"action": "search_people", "organization_id": "...", "titles": [...]}` (the organization id comes from `search_orgs`). Search results carry no email; reveal the chosen ones with `{"action": "reveal", "person_ids": ["..."]}`. Merge with the scout's people by name.

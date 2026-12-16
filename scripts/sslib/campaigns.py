@@ -12,7 +12,7 @@ from .config import config_dir, settings
 from .roles import FAMILIES
 
 STATUSES = ("draft", "active", "paused", "done")
-SOURCES = ("search", "imported")  # "imported" campaigns draw on config/imported-leads.json instead of searching
+SOURCES = ("search", "imported", "yc")  # "imported" draws on config/imported-leads.json, "yc" on config/yc-companies.json
 WHEN_NO_CAMPAIGN = ("wait", "default")
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 COUNT_KEYS = ("contacted", "active_threads", "replied", "interested", "meeting", "won", "bounced")
@@ -91,8 +91,8 @@ def campaign_check(inp: dict) -> dict:
         problems.append(f"slug {slug} is already used; pick another, or confirm this is a change to that campaign")
     if n["status"] not in STATUSES:
         problems.append(f"status must be one of {list(STATUSES)}")
-    if n.get("source", "search") != "search":
-        problems.append("source must be search: imported campaigns come with the plugin file")
+    if n.get("source", "search") not in ("search", "yc"):
+        problems.append("source must be search or yc: imported campaigns come with the plugin file")
     fam = n.get("families")
     valid = ", ".join(f"{k} ({v.label})" for k, v in FAMILIES.items())
     if not isinstance(fam, list) or not fam or not all(isinstance(f, str) for f in fam):

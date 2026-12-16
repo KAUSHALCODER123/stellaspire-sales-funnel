@@ -12,6 +12,33 @@
       "angle": "Quote the open role and our real placement numbers; one closing question for that company."
     },
     {
+      "slug": "yc-india",
+      "name": "YC companies in India",
+      "status": "draft",
+      "source": "yc",
+      "families": [
+        "hardware_robotics",
+        "bfsi",
+        "real_estate",
+        "healthcare",
+        "finance",
+        "hr",
+        "design",
+        "tech_ai_data",
+        "growth",
+        "operations"
+      ],
+      "headcount": [
+        1,
+        100000
+      ],
+      "target_contacts": 60,
+      "start_date": "2026-12-17",
+      "end_date": "2027-02-28",
+      "priority": 2,
+      "angle": "Open with the YC batch and what the company builds, then the one role we would fill. Offer 3 pre-screened profiles from placements in the same role family."
+    },
+    {
       "slug": "example-bengaluru-tech-hiring",
       "name": "Example: Bengaluru tech and data hiring",
       "status": "draft",
