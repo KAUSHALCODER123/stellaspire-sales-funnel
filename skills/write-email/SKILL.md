@@ -48,6 +48,15 @@ Compose inserts the proof sentence (step 1) and the opt-out line (above the sign
 
 Only ever write to the contact's verified address on the company domain. Never to the `.com` Stellaspire mailbox, never to a role mailbox.
 
+## Why replies happen (pick one per email)
+Adapted from Sellbird's cold-email playbook. Build every email around exactly one of these, using only the facts:
+1. **Recognition**: name their real situation in concrete words (the exact role, how long it has been listed).
+2. **Curiosity**: something they'd want to know about hiring for this role, paid off in the same email, never a fake hook.
+3. **Easy yes**: an ask so small that replying is easier than deleting (the free profiles, one word back).
+4. **Peer proof**: only from the app-authored proof sentence. Never write your own.
+Before running `check-email`, cut every sentence the email still works without, then every extra word. One idea per
+email. These are aids to writing. The rules and checks below always win.
+
 ## Voice
 One person writing to one person, the way a sharp recruiter writes to a busy founder. Plain, natural English a child of 8 could read, short sentences, every sentence under 15 words, mostly one- and two-syllable words. No jargon, no buzzwords. Every sentence must say something the reader does not already know. Never write lines that state the obvious ("an open seat slows your team", "it costs you time", "sorting through the pile"). Write about their world: "you" and "your" more than "I" and "we". No pleasantries: never "hope this finds you well", "congrats on", "I came across", "I wanted to reach out". Never ask for a call, a meeting or a chat.
 

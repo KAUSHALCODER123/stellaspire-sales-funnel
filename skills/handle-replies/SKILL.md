@@ -37,6 +37,11 @@ If you cannot tell, use `other` and list it under Needs Nikita.
 ### First pass with the reply-classifier
 For each inbound message launch the `reply-classifier` agent (Agent tool, `subagent_type` `reply-classifier`; several messages in one message) with the cleaned text. It returns `{"class", "return_date", "referral", "confidence"}` using the classes above plus `bounce` and `spam_complaint`. The hard unsubscribe rule above still runs first in your own session. You, the main session, decide the class yourself when `confidence` is below 0.7, when there is any ambiguity between `interested` and `other`, or when the agent output is malformed. Check its `return_date` and `referral` against the message. The agent never labels, sends or alerts; you do.
 
+## Playbook
+Before writing any suggested reply, read `skills/handle-replies/objections.md` (in this repository). Its hard rules
+apply to every class: opt-outs are final, anger and privacy complaints end the thread, nothing is made up, and anyone
+who asks whether this is automated gets a truthful answer.
+
 ## 3. Label and act
 Always add `SS/Replied` for a human reply, and `SS/Stopped` so no follow-up goes out. Then:
 
@@ -49,7 +54,7 @@ Always add `SS/Replied` for a human reply, and `SS/Stopped` so no follow-up goes
 | out_of_office | `SS/OOO` only (no `SS/Stopped`, no `SS/Replied`) | Read the return date from the message. Leave the thread alone; follow-up timing resumes after that date (daily-run skips threads with `SS/OOO` until the return date has passed, then removes `SS/OOO`). If no date is given, treat as 7 days from the message. |
 | bounce | `SS/Bounced`, `SS/Stopped` | Count it for `health`. Do not retry the address. |
 | spam_complaint | `SS/Do-not-contact`, `SS/Stopped` | Count it for `health` as a complaint, and make the note-to-self email as for unsubscribe. |
-| other | `SS/Replied`, `SS/Stopped` | List under Needs Nikita with the reply text. |
+| other | `SS/Replied`, `SS/Stopped` | List under Needs Nikita with the reply text. If it is a real objection or question (see the playbook), add a suggested reply below it. Nothing is sent. |
 
 Create any missing label first.
 
@@ -60,7 +65,7 @@ Do not edit any CSV. Create and send (or, in `dry_run`, only report) an email fr
 Draft in the same thread, plain text, under 40 words, no call ask, no meeting ask, no numbers, no links. Thank-free and short: say you will write to whoever owns hiring for the role, and ask for their name or address. Example shape: "Thanks for the pointer. Who handles hiring for the <role> role? A name or address is enough. Nikita". Run it through `check-email` only if you want the hints; it is not required. `send_mode`: `draft` creates a draft, `send` sends, `dry_run` reports only.
 
 ## Interested: suggested reply and alert
-Write a suggested reply to what they actually said: answer their question, offer the profiles or the next small step, no call ask unless they asked for one, plain voice as in `write-email`. Send this alert from the `.in` mailbox via the Gmail connector to `alert_email` in `config/settings.json`, in every `send_mode` except `dry_run` (in `dry_run` only show it in the report):
+Write a suggested reply to what they actually said, following the shape and objection notes in `objections.md`: answer their question, offer the profiles or the next small step, no call ask unless they asked for one, plain voice as in `write-email`. Send this alert from the `.in` mailbox via the Gmail connector to `alert_email` in `config/settings.json`, in every `send_mode` except `dry_run` (in `dry_run` only show it in the report):
 
 Alert once: never send an alert for a thread already labelled `SS/Alerted`, unless a new inbound message arrived after that alert was sent. After the alert email has sent successfully (not in `dry_run`) label the thread `SS/Alerted`. If the alert failed, do not label, so the next run tries again.
 
