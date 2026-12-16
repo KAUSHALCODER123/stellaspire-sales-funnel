@@ -35,8 +35,20 @@ Treat Apollo organisations like scout output: a candidate to verify.
 ## 3. Verify each company
 Merge the scout results, drop duplicates by domain, drop anything on the skip list or that looks like a staffing firm, investor, media, education, government body or non-profit. Then for each remaining company:
 
-1. Open the employer's own careers page and confirm it links the job board. If the careers page does not link the board, board ownership is unverified: set `on_employer_board` to false.
-2. Get the live roles. From the board directly (WebFetch the board URL) or from Apollo:
+1. Open the employer's own careers page (on the company's own domain) and confirm it links the job board. Pass the page's raw HTML (or every link on it) to the board detector:
+```
+python3 scripts/ss.py ats <<'JSON'
+{"action": "detect", "domain": "acme.in", "text": "<raw HTML or links of the careers page>"}
+JSON
+```
+`board` (`ats`, `token`, `board_url`) is the board that page links to, or null. A board found here was seen on the employer's own page, so `on_employer_board` is true. If the careers page does not link a board, board ownership is unverified: set `on_employer_board` to false. Never guess a board token from the company name.
+2. Get the live roles. When `detect` found a Greenhouse, Lever, Ashby or Workable board, read its public feed first (free, and exact about what is listed and since when):
+```
+python3 scripts/ss.py ats <<'JSON'
+{"action": "read", "ats": "greenhouse", "token": "acme", "title": "Backend Engineer"}
+JSON
+```
+`postings` lists every open role with `title`, `location`, `posted_at` and `url`; with `title`, `matches` holds the postings for that role and `status` is `active` or `closed`. Pass that `status` and the match's `posted_at` to `role-check`. A feed that answers `ats_board_not_found`, `ats_unreachable` or `network_blocked:<host>` gives no verdict: fall back to the board page (WebFetch or Firecrawl). Otherwise (Keka, or the employer's own page), read the board directly, or use Apollo:
 ```
 python3 scripts/ss.py apollo <<'JSON'
 {"action": "job_postings", "organization_id": "<Apollo organization id from search_orgs>"}
