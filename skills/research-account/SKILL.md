@@ -24,7 +24,7 @@ JSON
 
 ## 3. Rank and cut
 - Drop `DQ`. A `reason` of `company_type_not_allowed` means the `allowed_company_types` setting rules the company out; log that reason. Disqualifier, country and staffing rules live in the script; do not override.
-- Order P0, then P1, then P2. Within a priority, more fresh roles first, then more confirmed signals.
+- Order P0, then P1, then P2. Within a priority, the industry listed first in `allowed_company_types` (when it is set) goes first, then more fresh roles first, then more confirmed signals.
 - Only P0 and P1 go on to contacts by default. Take P2 only when you are short of leads and the caps are not yet filled; say so in the report.
 - Log every dropped lead with its reason for the report ("Skipped with reasons").
 

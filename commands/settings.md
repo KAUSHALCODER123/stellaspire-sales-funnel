@@ -19,7 +19,7 @@ Only these keys can be changed in chat, with these limits (`ss.py settings-check
 - `mailbox_daily_cap` (any whole number of 1 or more; no ceiling: the number Kaushal or Nikita gives is the day's cap)
 - `target_cities` (list of city names)
 - `exclude_domains` (list of domains)
-- `allowed_company_types` (list from `it_company`, `finance_company`, `it_gcc`, `finance_gcc`, `other_gcc`, `other`; empty means every company). "Only IT and finance GCCs" is `["it_gcc", "finance_gcc"]`; "any IT company, finance company or GCC" is all but `other`. It limits Apollo company searches and blocks first emails to any other company, in every campaign; sequences already started finish.
+- `allowed_company_types` (list from `it_company`, `finance_company`, `it_gcc`, `finance_gcc`, `other_gcc`, `other`; empty means every company). "Only IT and finance GCCs" is `["it_gcc", "finance_gcc"]`; "any IT company, finance company or GCC" is all but `other`. The order is the preference: the industry listed first gets most of the searching, so "mostly finance" puts the finance types first. It limits Apollo company searches and blocks first emails to any other company, in every campaign; sequences already started finish.
 - `when_no_campaign` (`wait` or `default`)
 - `alert_email` (an email address)
 - `max_companies_researched_per_run` (1 to 40)
