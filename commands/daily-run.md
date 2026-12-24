@@ -37,6 +37,9 @@ New outreach is targeted by campaigns. Nikita alone starts, changes, pauses and 
 ## Company types
 When the effective `allowed_company_types` is not empty, a first email goes only to companies of those types, whatever the campaign says. `company_type` comes from the `qualifier` agent's brief, never from a guess: pass it as `company.type` to `check-contacts` and as `company_type` to `gate` for step 1. A missing type is blocked. Follow-ups in sequences already started are not affected. Apollo is limited the same way: `search_orgs` needs an allowed `company_type`, and no Apollo people search, reveal or match is made for a company until `fit` has passed its type. For a `yc` campaign, run the `qualifier` and `fit` before any Apollo call, then look the company up with `domain` and its `company_type`. Report blocked companies under Skipped, and say so when the rule leaves a campaign with unused quota.
 
+## Buyer titles
+When the effective `allowed_buyer_titles` is not empty, it is the buyer title list everywhere in this run: for the `qualifier`, the `contact-scout` (`buyer_titles`; say that only these titles are allowed) and Apollo `search_people` (`titles`). It replaces the family's titles and a campaign's `seniority`. Reveal or match only people whose title fits it; `check-contacts` blocks everyone else with `title_not_buyer`. Follow-ups in sequences already started are not affected.
+
 ## Apollo access: the key first, the connector as a fallback
 Every Apollo call below goes through `ss.py apollo` (it uses `APOLLO_API_KEY` and needs the open web). That is the only path for scheduled runs.
 

@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 
 from .calendar_ist import IST, now_ist, parse_dt
+from .config import settings
 
 
 @dataclass(frozen=True)
@@ -113,11 +114,13 @@ def _words(text: str) -> str:
 
 
 def buyer_rank(title: str | None, family: str) -> int | None:
-    """Index of the first buyer title (priority order) the person's title contains, word-level; None if none."""
+    """Index of the first buyer title (priority order) the person's title contains, word-level; None if none.
+    The allowed_buyer_titles setting, when not empty, replaces every family's own list."""
     if not title or family not in FAMILIES:
         return None
     t = _words(title)
-    return next((i for i, b in enumerate(FAMILIES[family].buyer_titles) if _words(b) in t), None)
+    titles = settings().get("allowed_buyer_titles") or FAMILIES[family].buyer_titles
+    return next((i for i, b in enumerate(titles) if _words(b) in t), None)
 
 
 def title_matches_buyer(title: str | None, family: str) -> bool:

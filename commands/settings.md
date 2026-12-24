@@ -20,6 +20,7 @@ Only these keys can be changed in chat, with these limits (`ss.py settings-check
 - `target_cities` (list of city names)
 - `exclude_domains` (list of domains)
 - `allowed_company_types` (list from `it_company`, `finance_company`, `it_gcc`, `finance_gcc`, `other_gcc`, `other`; empty means every company). "Only IT and finance GCCs" is `["it_gcc", "finance_gcc"]`; "any IT company, finance company or GCC" is all but `other`. The order is the preference: the industry listed first gets most of the searching, so "mostly finance" puts the finance types first. It limits Apollo company searches and blocks first emails to any other company, in every campaign; sequences already started finish.
+- `allowed_buyer_titles` (list of job titles in preference order; empty means each role family's own list). Only people whose title contains one of these get a first email, in every campaign. List each spelling ("CFO" and "Chief Financial Officer"). Sequences already started finish.
 - `when_no_campaign` (`wait` or `default`)
 - `alert_email` (an email address)
 - `max_companies_researched_per_run` (1 to 40)
