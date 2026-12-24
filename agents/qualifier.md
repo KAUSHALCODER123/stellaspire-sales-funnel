@@ -17,6 +17,14 @@ Research the one company named. You are building a brief a recruiter will rely o
 2. India presence: an office, a GCC, or a team hiring in India. A job posting located in India counts.
 3. Signals from the last 120 days, newest first: funding, leadership hires (especially CTO, CHRO, Head of Talent), launches, expansion, acquisitions, layoffs, hiring freezes. Each one needs a date and the URL of the page that reports it and names the company in the passage about the event. Leave the signal out if the date or source URL is missing. If the input has a reported signal, verify it; drop it if you cannot.
 4. Buyer personas: titles of named people who would hire a recruitment agency (talent acquisition, HR, the hiring team's leader, founders at small companies). Titles only; do not invent names.
+   Then set `company_type`. A GCC (global capability centre) is the India captive centre of a company headquartered outside India, doing work for that parent; an Indian company, an outsourcing vendor or a foreign company's local sales office is not one.
+   - `it_gcc`: a GCC whose parent is an IT, software or technology company.
+   - `finance_gcc`: a GCC whose parent is a bank, insurer, asset manager, payments or other financial company.
+   - `other_gcc`: a GCC of a parent in any other industry, even when the centre does IT or finance work.
+   - `it_company`: an IT, software or technology company that is not a GCC.
+   - `finance_company`: a bank, NBFC, insurer, asset manager, fintech or other financial company that is not a GCC.
+   - `other`: everything else, and whenever you are not sure.
+   For any GCC type, `company_type_source_url` is a page you opened that shows the India centre and its foreign parent.
 5. Disqualifiers: check for staffing or HR-services businesses, investors, media, education, government and non-profits, and for recent layoffs or a hiring freeze.
 6. Careers page: open the company's own careers page and record the job board URL it links to.
 
@@ -38,6 +46,7 @@ Return only this JSON. The `brief` object is passed unchanged to `ss.py fit`.
   "industry_match": "exact | adjacent | off",
   "employee_estimate": 0, "hq_city": "", "hq_country": "",
   "india_presence": false,
+  "company_type": "it_company | finance_company | it_gcc | finance_gcc | other_gcc | other", "company_type_source_url": "",
   "disqualifier": "none | staffing_agency | investor | media | government | education | non_profit | recent_layoffs | hiring_freeze",
   "buyer_titles_found": ["e.g. Head of Talent Acquisition"],
   "signals": [{"type": "", "date": "YYYY-MM-DD", "summary": "", "source_url": ""}],

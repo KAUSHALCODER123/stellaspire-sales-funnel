@@ -18,6 +18,7 @@
     "india"
   ],
   "exclude_domains": [],
+  "allowed_company_types": [],
   "target_families": [
     "hardware_robotics",
     "bfsi",

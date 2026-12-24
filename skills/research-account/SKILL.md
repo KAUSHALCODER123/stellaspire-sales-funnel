@@ -23,9 +23,9 @@ JSON
 `roles` is the number of verified fresh roles, `signals` the number of confirmed signals. The output has `fit` and `priority` (`P0`, `P1`, `P2` or `DQ`).
 
 ## 3. Rank and cut
-- Drop `DQ`. Disqualifier, country and staffing rules live in the script; do not override.
-- Order P0, then P1, then P2. Within a priority, more fresh roles first, then more confirmed signals.
+- Drop `DQ`. A `reason` of `company_type_not_allowed` means the `allowed_company_types` setting rules the company out; log that reason. Disqualifier, country and staffing rules live in the script; do not override.
+- Order P0, then P1, then P2. Within a priority, the industry listed first in `allowed_company_types` (when it is set) goes first, then more fresh roles first, then more confirmed signals.
 - Only P0 and P1 go on to contacts by default. Take P2 only when you are short of leads and the caps are not yet filled; say so in the report.
 - Log every dropped lead with its reason for the report ("Skipped with reasons").
 
-Pass the ranked list to the contacts step in `daily-run`, and report how many companies you researched of `research_budget`.
+Keep each company's `company_type` with it: `check-contacts` and `gate` need it. Pass the ranked list to the contacts step in `daily-run`, and report how many companies you researched of `research_budget`.

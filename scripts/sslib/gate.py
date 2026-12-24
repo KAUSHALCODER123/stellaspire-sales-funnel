@@ -12,7 +12,7 @@ import re
 from datetime import datetime, time, timedelta
 
 from .calendar_ist import IST, non_working_day, now_ist
-from .config import rows, settings
+from .config import company_type_allowed, rows, settings
 from .guard import ROLE_MAILBOXES, _blocked, _norm
 
 WINDOW_OPEN, WINDOW_CLOSE = time(7, 0), time(19, 0)  # IST, on Indian working days; the 07:07 daily run falls inside
@@ -41,7 +41,7 @@ def send_window(now: datetime) -> dict:
 
 def gate(inp: dict) -> dict:
     """Input: to, step (1 to 5, or "referral" for a reply in a thread), subject (step 1), body (the final text from
-    compose), email_status (from email-verify), company_domain, thread_has_inbound (a reply from them is in the
+    compose), email_status (from email-verify), company_domain, company_type (step 1), thread_has_inbound (a reply from them is in the
     thread), do_not_contact (addresses and domains), emailed_today (addresses already sent or drafted to today),
     now. Output: ok (deliver now), hold (deliver later, at send_at), reasons."""
     cfg = settings()
@@ -64,6 +64,8 @@ def gate(inp: dict) -> dict:
         reasons.append("they_replied")  # handle-replies owns this thread now
     if cold and to in {_norm(e) for e in inp.get("emailed_today") or []}:
         reasons.append("already_emailed_today")
+    if step == 1 and not company_type_allowed(inp.get("company_type")):  # follow-ups already started may finish
+        reasons.append("company_type_not_allowed")
     if cold and cfg.get("paused"):
         reasons.append("paused")
     if step == 1 and not subject:

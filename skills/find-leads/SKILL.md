@@ -16,6 +16,8 @@ Search Gmail for the newest message labelled `SS/Lessons` and read it. Use it as
 ## 1. Pick the slices
 Use the effective settings (`config/settings.json` plus the `load-settings` overrides of this run): `target_families` and `target_cities`. Use families and cities from there only, unless the run passes a campaign: then use that campaign's `families`, `cities`, `industries` (sector words for scouts and Apollo keywords), `headcount` (the Apollo `headcount` range) and `seniority` (buyer titles to prefer later), and nothing outside them. Target company and role traits only, never personal traits of any person. Rotate: choose a different family/city pair and a different `board_site` slice than the last run where the run history lets you tell (otherwise vary by weekday). Board slices: `site:jobs.lever.co`, `site:boards.greenhouse.io OR site:job-boards.greenhouse.io`, `site:jobs.ashbyhq.com`, `site:keka.com/careers`. Growth focus options: a funding round; a new India office or global capability centre; a major expansion, new product line or acquisition; a new CXO, CTO or HR leader.
 
+If the effective `allowed_company_types` is not empty, it applies to every slice and campaign: look only for companies of those types. For `it_gcc` and `finance_gcc`, tell each scout in `profile` to propose only India captive centres (global capability centres) of foreign IT or financial companies, add "global capability centre", "GCC" and "captive centre" to the searches, and use the growth focus "a new India office or global capability centre". The order of the list is the preference: search the first type's industry first (for example `finance_company` and `finance_gcc` when a finance type is first) and give it about two thirds of the scouts and of `research_budget`; the other types get the rest, and any share the first industry can't fill. Drop a company that plainly isn't one before spending research budget on it. If too few are found, send fewer emails; never widen the types.
+
 Build the `skip` list: companies already reviewed this week, plus every domain in `config/already-contacted.csv` and every domain with an `SS/*` thread in Gmail. Keep it to about 40 names, most recent first.
 
 ## 1b. Research budget
@@ -30,6 +32,8 @@ python3 scripts/ss.py apollo <<'JSON'
 {"action": "search_orgs", "keywords": ["..."], "locations": ["Pune, India"], "headcount": [50, 500]}
 JSON
 ```
+When `allowed_company_types` is not empty, every `search_orgs` call must carry an allowed `company_type` (for example `"company_type": "it_gcc"`): the script refuses any other search, and picks the keywords for that type itself. To look up one known company, add `"domain"`. The same limit holds for the Apollo connector tools: search only for the allowed types, with those keywords.
+
 Treat Apollo organisations like scout output: a candidate to verify.
 
 ## 3. Verify each company

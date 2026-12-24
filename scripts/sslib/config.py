@@ -34,6 +34,16 @@ def settings() -> dict:
     return cfg
 
 
+COMPANY_TYPES = ("it_company", "finance_company", "it_gcc", "finance_gcc", "other_gcc", "other")  # what the qualifier may call a company
+
+
+def company_type_allowed(company_type) -> bool:
+    """The allowed_company_types setting: an empty list lets every company through; otherwise only a listed type
+    passes, so a company whose type is missing or unknown is blocked."""
+    allowed = settings().get("allowed_company_types") or []
+    return not allowed or company_type in allowed
+
+
 def rows(name: str) -> list[dict]:
     path = config_dir() / name
     if not path.exists():
