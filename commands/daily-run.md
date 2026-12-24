@@ -34,6 +34,9 @@ Use the `effective` settings from step 0a (`config/settings.json` plus overrides
 ## Campaigns are decided by a person
 New outreach is targeted by campaigns. Nikita alone starts, changes, pauses and ends campaigns, by chatting with `commands/campaign.md`. Each campaign is a note-to-self in the `.in` mailbox, subject `SS Campaign <slug>`, label `SS/Campaigns`, body = the campaign JSON; the newest note per slug wins, and `config/campaigns.json` is only a read-only seed list. This run (and `reply-check`) only READS `SS Campaign` notes. You never create, change, activate, pause or delete a campaign or its notes, and never choose targeting yourself. Suggested campaigns are only text in a report or email. A campaign's `angle` is optional guidance for the email writer; it never overrides copy rules or `check-email`. A note whose body is not valid JSON is skipped and listed under Needs Nikita, with its slug.
 
+## Company types
+When the effective `allowed_company_types` is not empty, a first email goes only to companies of those types, whatever the campaign says. `company_type` comes from the `qualifier` agent's brief, never from a guess: pass it as `company.type` to `check-contacts` and as `company_type` to `gate` for step 1. A missing type is blocked. Follow-ups in sequences already started are not affected. Apollo is limited the same way: `search_orgs` needs an allowed `company_type`, and no Apollo people search, reveal or match is made for a company until `fit` has passed its type. For a `yc` campaign, run the `qualifier` and `fit` before any Apollo call, then look the company up with `domain` and its `company_type`. Report blocked companies under Skipped, and say so when the rule leaves a campaign with unused quota.
+
 ## Apollo access: the key first, the connector as a fallback
 Every Apollo call below goes through `ss.py apollo` (it uses `APOLLO_API_KEY` and needs the open web). That is the only path for scheduled runs.
 
@@ -133,7 +136,7 @@ python3 scripts/ss.py imported-leads <<'JSON'
 {"limit": 10}
 JSON
 ```
-  Use twice the campaign's `quota_today` as `limit`. `candidates` are leads whose role is still recent enough (listed by the employer's own board first, then the newest), each with `company`, `segment`, `contact` (verified email, LinkedIn profile) and `role` (`title`, `url`, `posted_at`, `on_employer_board`). `skipped` says why the others are out (`stale`, `undated`, `not_hireable`); report them. Confirm each candidate's role is still open with the `role-checker` agent (company domain, role title, role `url`) and drop it if `status` is `closed`. These leads skip the `research-account` skill and step 5 items 1 to 3, because the contact is already known and verified. Go on with step 5 item 4 (the Hiresome proof), then step 6.
+  Use twice the campaign's `quota_today` as `limit`. `candidates` are leads whose role is still recent enough (listed by the employer's own board first, then the newest), each with `company`, `segment`, `contact` (verified email, LinkedIn profile) and `role` (`title`, `url`, `posted_at`, `on_employer_board`). `skipped` says why the others are out (`stale`, `undated`, `not_hireable`); report them. Confirm each candidate's role is still open with the `role-checker` agent (company domain, role title, role `url`) and drop it if `status` is `closed`. When `allowed_company_types` is not empty, run the `qualifier` agent and `fit` on each remaining candidate first (it counts towards `research_budget`), and drop any with `company_type_not_allowed`. Otherwise these leads skip the `research-account` skill. They also skip step 5 items 1 to 3, because the contact is already known and verified. Go on with step 5 item 4 (the Hiresome proof), then step 6.
 - A campaign whose `source` is `yc` (YC companies with an India presence, listed in `config/yc-companies.json`): the companies are known, so do not search for them. Ask the script which are left:
 ```
 python3 scripts/ss.py yc-companies <<'JSON'
@@ -184,7 +187,7 @@ Build the history from Gmail:
 ```
 python3 scripts/ss.py check-contacts <<'JSON'
 {"candidates": [{"email": "asha@example.com", "email_status": "verified", "title": "Head of Talent", "country": "India",
-  "company": {"name": "Acme", "domain": "example.com"}, "segment": "tech_ai_data"}],
+  "company": {"name": "Acme", "domain": "example.com", "type": "it_gcc"}, "segment": "tech_ai_data"}],
  "history": {"sent_to": [], "open_threads_by_domain": {}, "engaged_domains": []},
  "do_not_contact": []}
 JSON

@@ -2,7 +2,7 @@
 from datetime import timedelta
 
 from .calendar_ist import now_ist, parse_dt
-from .config import rows, settings
+from .config import company_type_allowed, rows, settings
 from .roles import title_matches_buyer
 
 COOLDOWN = timedelta(days=90)
@@ -58,6 +58,8 @@ def check_contacts(inp: dict) -> dict:
             reasons.append("already_contacted")
         if any(_under(d, x) for d in (domain, company_domain) if d for x in excluded):
             reasons.append("domain_excluded")
+        if not company_type_allowed((c.get("company") or {}).get("type")):
+            reasons.append("company_type_not_allowed")
         if _norm(c.get("country")) not in allowed_countries:
             reasons.append("country_not_allowed")
         if not title_matches_buyer(c.get("title"), c.get("segment") or ""):

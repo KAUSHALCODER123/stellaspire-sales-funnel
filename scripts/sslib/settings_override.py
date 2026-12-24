@@ -2,7 +2,7 @@
 import json
 import re
 
-from .config import base_settings, override_path
+from .config import COMPANY_TYPES, base_settings, override_path
 
 SEND_MODES = ("dry_run", "draft", "send")
 WHEN_NO_CAMPAIGN = ("wait", "default")
@@ -32,6 +32,8 @@ RULES = {
     "target_cities": (_str_list, "target_cities must be a list of city names"),
     "exclude_domains": (lambda v: _str_list(v) and all(DOMAIN.match(x.strip().lower()) for x in v),
                         "exclude_domains must be a list of domains like example.com"),
+    "allowed_company_types": (lambda v: _str_list(v) and all(x in COMPANY_TYPES for x in v),
+                              f"allowed_company_types must be a list from {list(COMPANY_TYPES)}, or empty for all companies"),
     "when_no_campaign": (lambda v: v in WHEN_NO_CAMPAIGN and isinstance(v, str),
                          f"when_no_campaign must be one of {list(WHEN_NO_CAMPAIGN)}"),
     "alert_email": (lambda v: isinstance(v, str) and bool(EMAIL.match(v)), "alert_email must be a valid email address"),

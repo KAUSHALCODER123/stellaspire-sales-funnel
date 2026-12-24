@@ -11,6 +11,7 @@ import urllib.request
 from pathlib import Path
 
 from .calendar_ist import now_ist
+from .config import company_type_allowed
 from .netblock import blocked_host
 
 BASE = "https://api.apollo.io/api/v1"
@@ -18,6 +19,12 @@ ORG_FIELDS = ("id", "name", "primary_domain", "website_url", "industry", "estima
               "linkedin_url", "naics_codes", "sic_codes")
 JOB_FIELDS = ("id", "title", "city", "state", "country", "url", "posted_at")
 PERSON_FIELDS = ("id", "name", "first_name", "last_name", "title", "email", "email_status", "country", "linkedin_url")
+
+_GCC_TAGS = ["global capability center", "global capability centre", "global in-house center", "captive center"]
+TYPE_KEYWORDS = {  # what a company search may look for, per company type; the qualifier then confirms the type
+    "it_company": ["information technology", "software development", "saas", "it services"],
+    "finance_company": ["financial services", "banking", "fintech", "insurance", "nbfc", "asset management"],
+    "it_gcc": _GCC_TAGS, "finance_gcc": _GCC_TAGS, "other_gcc": _GCC_TAGS}
 
 
 class ApolloError(Exception):
@@ -87,18 +94,29 @@ def _trim(rows, fields: tuple[str, ...]) -> list[dict]:
     return [{k: r.get(k) for k in fields} for r in rows if isinstance(r, dict)]
 
 
+def _org_search(inp: dict) -> dict:
+    """The company search body. Under the allowed_company_types rule a search must name an allowed company_type, and
+    its keywords come from TYPE_KEYWORDS, not the caller. `domain` looks up one company already known."""
+    kind = inp.get("company_type")
+    if not company_type_allowed(kind):
+        raise ValueError(f"company_type_not_allowed: search_orgs needs a company_type from allowed_company_types, got {kind}")
+    lo, hi = inp["headcount"]
+    body = {"organization_locations": inp["locations"], "organization_num_employees_ranges": [f"{lo},{hi}"],
+            "page": inp.get("page", 1), "per_page": inp.get("per_page", 25)}
+    if inp.get("domain"):
+        return {**body, "q_organization_domains_list": [inp["domain"]]}
+    return {**body, "q_organization_keyword_tags": TYPE_KEYWORDS.get(kind) or inp["keywords"]}
+
+
 def apollo(inp: dict) -> dict:
     action = inp["action"]
+    search = _org_search(inp) if action == "search_orgs" else None  # refuse before counting or calling
     if action == "usage":
         return _usage(inp)
     if action in ("search_orgs", "job_postings", "search_people"):
         _count(inp, action)
     if action == "search_orgs":
-        lo, hi = inp["headcount"]
-        res = _request("POST", "/mixed_companies/search", {
-            "q_organization_keyword_tags": inp["keywords"], "organization_locations": inp["locations"],
-            "organization_num_employees_ranges": [f"{lo},{hi}"], "page": inp.get("page", 1),
-            "per_page": inp.get("per_page", 25)})
+        res = _request("POST", "/mixed_companies/search", search)
         return {"organizations": _trim(res.get("organizations", []) + res.get("accounts", []), ORG_FIELDS)}
     if action == "job_postings":
         res = _request("GET", f"/organizations/{urllib.parse.quote(str(inp['organization_id']), safe='')}/job_postings")

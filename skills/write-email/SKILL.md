@@ -42,7 +42,7 @@ Compose inserts the proof sentence (step 1) and the opt-out line (above the sign
 ```
 python3 scripts/ss.py gate <<'JSON'
 {"to": "asha.rao@acme.in", "step": 1, "subject": "<compose subject>", "body": "<compose body>", "email_status": "verified",
- "company_domain": "acme.in", "thread_has_inbound": false, "do_not_contact": [], "emailed_today": []}
+ "company_domain": "acme.in", "company_type": "it_gcc", "thread_has_inbound": false, "do_not_contact": [], "emailed_today": []}
 JSON
 ```
 `email_status` is the contact's `email-verify` status. `thread_has_inbound`: for steps 2 to 5, re-read the thread now; true if any message from them (not an auto-reply) is in it. `do_not_contact`: the run's current list (labels and `SS DNC` notes). `emailed_today`: every address emailed or drafted to so far today, by this run and by today's `SS Drafted` ledger notes. If `ok` is true, deliver. If `hold` is true (send mode only, outside 07:00 to 19:00 IST on a working day), deliver nothing now: list the email under "Held for the send window" with its `send_at`; the next daily run writes it again. Any `reasons`: deliver nothing, skip this contact for today and log "Skipped: final check, <reasons>". Never change the text or the inputs to get past it.
