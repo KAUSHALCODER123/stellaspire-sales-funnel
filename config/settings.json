@@ -19,6 +19,7 @@
   ],
   "exclude_domains": [],
   "allowed_company_types": [],
+  "allowed_buyer_titles": [],
   "target_families": [
     "hardware_robotics",
     "bfsi",

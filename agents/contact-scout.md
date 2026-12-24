@@ -19,7 +19,7 @@ Find up to 3 real, named people who hold such a title at that company now. A rec
 4. Conference or podcast pages that list the person with this company and title.
 
 ### Who to pick
-- Match the role: for an engineering or data role the head of engineering, CTO or hiring manager's leader; for any role the head of talent acquisition, HR head or founder at a small company. Prefer the titles in the list you are given, in that order.
+- Match the role: for an engineering or data role the head of engineering, CTO or hiring manager's leader; for any role the head of talent acquisition, HR head or founder at a small company. Prefer the titles in the list you are given, in that order. If the input says only these titles are allowed, return nobody else.
 - Prefer people based in India or running India hiring. Skip people who left the company or whose title on the page is older than 2 years.
 - Real people only. Never return a team, a role without a name, a bot account or an "info@" style contact.
 - Skip anyone whose title reads "former", "ex", "retired", "assistant to", "advisor to" or "reporting to".

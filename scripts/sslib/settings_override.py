@@ -34,6 +34,8 @@ RULES = {
                         "exclude_domains must be a list of domains like example.com"),
     "allowed_company_types": (lambda v: _str_list(v) and all(x in COMPANY_TYPES for x in v),
                               f"allowed_company_types must be a list from {list(COMPANY_TYPES)}, or empty for all companies"),
+    "allowed_buyer_titles": (lambda v: _str_list(v) and all(re.search(r"[A-Za-z0-9]", x) for x in v),
+                             "allowed_buyer_titles must be a list of job titles, or empty for each role family's own titles"),
     "when_no_campaign": (lambda v: v in WHEN_NO_CAMPAIGN and isinstance(v, str),
                          f"when_no_campaign must be one of {list(WHEN_NO_CAMPAIGN)}"),
     "alert_email": (lambda v: isinstance(v, str) and bool(EMAIL.match(v)), "alert_email must be a valid email address"),
